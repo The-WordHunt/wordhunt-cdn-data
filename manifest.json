@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2026.12.17.1",
+  "generatedAtUtc": "2026-12-17T13:04:04Z",
+  "dictionaryPacks": [
+    {
+      "id": "dict_a",
+      "bucket": "a",
+      "path": "dict/dict_a.json.gz",
+      "sha256": "08d47953f346c56b2a1b8dbd706ff035be925521e9dc8b4b1c2f2bfc4fd7e5aa",
+      "compressedBytes": 331,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_b",
+      "bucket": "b",
+      "path": "dict/dict_b.json.gz",
+      "sha256": "a627e9891cbe36bfa22a7a2ab34a4e48c55dd266a62fb107ecedc45a88e97f05",
+      "compressedBytes": 329,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_c",
+      "bucket": "c",
+      "path": "dict/dict_c.json.gz",
+      "sha256": "2fd5487269e2bde612a2f0d14e433e3028f335d60909b57756804b08579c6438",
+      "compressedBytes": 263,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_d",
+      "bucket": "d",
+      "path": "dict/dict_d.json.gz",
+      "sha256": "3ab4dc1e73ff077e539c441e9eba914ee1b6e5ff1fae453cde3abc6adfb0b4aa",
+      "compressedBytes": 230,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_e",
+      "bucket": "e",
+      "path": "dict/dict_e.json.gz",
+      "sha256": "d6d66e40452650deb413a91e744d9c7fbe62da869b22cf7c31a969804e12bdab",
+      "compressedBytes": 243,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_f",
+      "bucket": "f",
+      "path": "dict/dict_f.json.gz",
+      "sha256": "38905c508782b86b59abaa3d585ae86c62ef3743ad5b34fc44d0c635fee287a1",
+      "compressedBytes": 264,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_g",
+      "bucket": "g",
+      "path": "dict/dict_g.json.gz",
+      "sha256": "9eb1d1b6523d229103b3d151282b6a03cec083ac08c71d1a35e415a800a43c4e",
+      "compressedBytes": 265,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_h",
+      "bucket": "h",
+      "path": "dict/dict_h.json.gz",
+      "sha256": "79b93e80a59b4cf02d12e0a3ab04918bd2c0d14aba61989a9b609a62f224befb",
+      "compressedBytes": 246,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_i",
+      "bucket": "i",
+      "path": "dict/dict_i.json.gz",
+      "sha256": "f50e5726942ba7076f764335ecc4adb1e0119ddd394dcc08e1e3effe9b440ea2",
+      "compressedBytes": 282,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_j",
+      "bucket": "j",
+      "path": "dict/dict_j.json.gz",
+      "sha256": "20ed53b5e338d98ac2501548b409643268821a7c179ce0fcf3c415f62bafb086",
+      "compressedBytes": 260,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_k",
+      "bucket": "k",
+      "path": "dict/dict_k.json.gz",
+      "sha256": "9ec64294bd75a7f797f1160a793975a8962a23406e9c88ef18300f04aac024eb",
+      "compressedBytes": 238,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_l",
+      "bucket": "l",
+      "path": "dict/dict_l.json.gz",
+      "sha256": "0ae5c80f0f7e1f4f785be624c36da6559a4cb56c434b39ddd6429604e6f8acc1",
+      "compressedBytes": 262,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_m",
+      "bucket": "m",
+      "path": "dict/dict_m.json.gz",
+      "sha256": "ad0bc5d12243a22e71fa5890109c2bb5eb2889cbbd79f7fe75e64ddc93e75efb",
+      "compressedBytes": 266,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_n",
+      "bucket": "n",
+      "path": "dict/dict_n.json.gz",
+      "sha256": "ab490f346a0f259f2e09287232cefb50c34e6f159b725cd6c5ccdec5da3ec7cc",
+      "compressedBytes": 247,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_o",
+      "bucket": "o",
+      "path": "dict/dict_o.json.gz",
+      "sha256": "19a395fe9161cbcd052193dc1c383cda754dfb4e8512280a45ba8294228fa2b8",
+      "compressedBytes": 282,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_p",
+      "bucket": "p",
+      "path": "dict/dict_p.json.gz",
+      "sha256": "814a652a8ae4e25635643564eb81a62cbe1a58c93c8559ce8f87fadaead8ad7b",
+      "compressedBytes": 265,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_q",
+      "bucket": "q",
+      "path": "dict/dict_q.json.gz",
+      "sha256": "7ec60901527141420fdd77c34e9460c4c33e5323495f956f4231fe136e7fe01c",
+      "compressedBytes": 254,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_r",
+      "bucket": "r",
+      "path": "dict/dict_r.json.gz",
+      "sha256": "e5236ced8df1777a817a21ca7fc0868143ec1bc7f4bb531e8ab45e77f90c78a6",
+      "compressedBytes": 247,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_s",
+      "bucket": "s",
+      "path": "dict/dict_s.json.gz",
+      "sha256": "90a37d7c9774eeb7d599045a62155e8e852fd6dab79534ebe273f12947eb7081",
+      "compressedBytes": 266,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_t",
+      "bucket": "t",
+      "path": "dict/dict_t.json.gz",
+      "sha256": "1290c5ed13e822c761cfc1d1afc51343077f4c2c9977c62e5741ff9b3617fe61",
+      "compressedBytes": 255,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_u",
+      "bucket": "u",
+      "path": "dict/dict_u.json.gz",
+      "sha256": "848b9b76c9a2182af0ad95ae217c06b3f7a775409302cebfe90a30ecf1ff8bc1",
+      "compressedBytes": 262,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_v",
+      "bucket": "v",
+      "path": "dict/dict_v.json.gz",
+      "sha256": "07fe2b086b01b8c514f727ab280445285dfa390b01f9131aab9360e323364ea7",
+      "compressedBytes": 273,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_w",
+      "bucket": "w",
+      "path": "dict/dict_w.json.gz",
+      "sha256": "c923045b8124b9d0d6204387203c85b9bd0763fd2150617e4980d5abef3f4065",
+      "compressedBytes": 254,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_x",
+      "bucket": "x",
+      "path": "dict/dict_x.json.gz",
+      "sha256": "1605ca7ea30158316ee3d195e976077ab5de64ea689fa8f3f47630ea5da41b3c",
+      "compressedBytes": 244,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_y",
+      "bucket": "y",
+      "path": "dict/dict_y.json.gz",
+      "sha256": "4da98d82a94b16f09cc5e47c2677d7b40f425819528fc287d00358fe3a98b0da",
+      "compressedBytes": 238,
+      "entryCount": 1
+    },
+    {
+      "id": "dict_z",
+      "bucket": "z",
+      "path": "dict/dict_z.json.gz",
+      "sha256": "2aeba7576ffbc3f8a5e96cdb954abad0fe639ea5a958761d7d573bedf4f372ca",
+      "compressedBytes": 246,
+      "entryCount": 1
+    }
+  ],
+  "levelBatches": [
+    {
+      "id": "levels_0001_0100",
+      "batchIndex": 0,
+      "startLevel": 1,
+      "endLevel": 100,
+      "path": "levels/levels_0001_0100.json.gz",
+      "sha256": "4b1d886b50e732746c8c9d27e0ff22b7e83383e6953465d0356995273a2f2dc3",
+      "compressedBytes": 15536,
+      "levelCount": 100
+    }
+  ]
+}
