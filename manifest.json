@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "contentVersion": "2026.12.18.1",
-  "generatedAtUtc": "2026-12-18T15:44:14Z",
+  "generatedAtUtc": "2026-12-18T16:14:16Z",
   "newsUpdatedAtUtc": "2026-12-18T08:27:58Z",
   "newsRetentionDays": 15,
   "dictionaryPacks": [
@@ -1669,6 +1669,136 @@
       "path": "levels/levels_7401_7500.json.gz",
       "sha256": "19b0a1e964354b0a2f56bbdc96144ed03e8389915f0e38bfd3672dbeb93c639d",
       "compressedBytes": 2081607,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7501_7600",
+      "batchIndex": 75,
+      "startLevel": 7501,
+      "endLevel": 7600,
+      "path": "levels/levels_7501_7600.json.gz",
+      "sha256": "ad96706279b6926ecc9e23bf2936311f80d9617161013ef518e81035148eed93",
+      "compressedBytes": 2139755,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7601_7700",
+      "batchIndex": 76,
+      "startLevel": 7601,
+      "endLevel": 7700,
+      "path": "levels/levels_7601_7700.json.gz",
+      "sha256": "b74d656c98428f6ff1eb5b42964bc2b838603838197607060f1b9b802d96d86f",
+      "compressedBytes": 2115244,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7701_7800",
+      "batchIndex": 77,
+      "startLevel": 7701,
+      "endLevel": 7800,
+      "path": "levels/levels_7701_7800.json.gz",
+      "sha256": "6f5a5bcbefa6134645e80b2313c248e3eb44b2c700e45cd767885a47ae2a3b4a",
+      "compressedBytes": 2298897,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7801_7900",
+      "batchIndex": 78,
+      "startLevel": 7801,
+      "endLevel": 7900,
+      "path": "levels/levels_7801_7900.json.gz",
+      "sha256": "75fe2ec4d138b6f93bb7975153da336fb88e7609058471e6313314e9495d98e5",
+      "compressedBytes": 2453624,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7901_8000",
+      "batchIndex": 79,
+      "startLevel": 7901,
+      "endLevel": 8000,
+      "path": "levels/levels_7901_8000.json.gz",
+      "sha256": "54cbcf29da5398f235d12202f2db2c413e3951ec2d9b47445a8f1a70ea4aa78d",
+      "compressedBytes": 2460117,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8001_8100",
+      "batchIndex": 80,
+      "startLevel": 8001,
+      "endLevel": 8100,
+      "path": "levels/levels_8001_8100.json.gz",
+      "sha256": "d471a2cf0d01d56fe9dc55ba2d497c996869f71940743463f2b6b994718e087b",
+      "compressedBytes": 2484397,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8101_8200",
+      "batchIndex": 81,
+      "startLevel": 8101,
+      "endLevel": 8200,
+      "path": "levels/levels_8101_8200.json.gz",
+      "sha256": "4fc52f2ae214fb52fcaf58e36dd42fcce5d34410c5e7d0aa0cc57e004e2bdad7",
+      "compressedBytes": 2621619,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8201_8300",
+      "batchIndex": 82,
+      "startLevel": 8201,
+      "endLevel": 8300,
+      "path": "levels/levels_8201_8300.json.gz",
+      "sha256": "c0338541aa2a28ed4998dc9571c372c9b6454d1808dbba0cc00c2dd1d2974d94",
+      "compressedBytes": 2660874,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8301_8400",
+      "batchIndex": 83,
+      "startLevel": 8301,
+      "endLevel": 8400,
+      "path": "levels/levels_8301_8400.json.gz",
+      "sha256": "1fde8ba3b780f6400d13370b82be3a5db1f0daa0a08bb26754bce94d4b650b59",
+      "compressedBytes": 2772910,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8401_8500",
+      "batchIndex": 84,
+      "startLevel": 8401,
+      "endLevel": 8500,
+      "path": "levels/levels_8401_8500.json.gz",
+      "sha256": "bb70015e988202e16274a93fdab4148f677aaeaad0c5ac150e4db32c8e4a262e",
+      "compressedBytes": 2704282,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8501_8600",
+      "batchIndex": 85,
+      "startLevel": 8501,
+      "endLevel": 8600,
+      "path": "levels/levels_8501_8600.json.gz",
+      "sha256": "8ff6e10cdf2e3741910c7fd8d9181d57e72b2da3434e232963017eb7cf0f5234",
+      "compressedBytes": 2811248,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8601_8700",
+      "batchIndex": 86,
+      "startLevel": 8601,
+      "endLevel": 8700,
+      "path": "levels/levels_8601_8700.json.gz",
+      "sha256": "5273c61435573618b022496760862b24e4a67ce3ea7bc893c574d33efc15ce6e",
+      "compressedBytes": 2960431,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8701_8800",
+      "batchIndex": 87,
+      "startLevel": 8701,
+      "endLevel": 8800,
+      "path": "levels/levels_8701_8800.json.gz",
+      "sha256": "fb5751e332a3f11f0572ed3f9cc8b04938e9a5d70f3d9289d98c059030bab69f",
+      "compressedBytes": 2856632,
       "levelCount": 100
     }
   ]
