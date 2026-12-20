@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "contentVersion": "2026.12.20.1",
-  "generatedAtUtc": "2026-12-20T02:09:37Z",
+  "generatedAtUtc": "2026-12-20T06:44:45Z",
   "newsUpdatedAtUtc": "2026-12-20T02:09:14Z",
   "newsRetentionDays": 15,
   "dictionaryPacks": [
@@ -464,316 +464,316 @@
       "id": "topic_surprise_mix",
       "categoryId": "surprise_mix",
       "path": "topics/topic_surprise_mix.json.gz",
-      "sha256": "d66f0b234d69d09b0763bd3bd779bde6c835b00792982fd46a08616cd70c2144",
-      "compressedBytes": 49854,
-      "articleCount": 8,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "8566d0e5c9b9a1d58456aca0575b288a048f0840e91ba6338f3067e1b79f67bb",
+      "compressedBytes": 76820,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_astronomy_cosmos",
       "categoryId": "astronomy_cosmos",
       "path": "topics/topic_astronomy_cosmos.json.gz",
-      "sha256": "bd449847ff37de88dd2030a1290234b2a161486e3c24bc6d955d578efe918c78",
-      "compressedBytes": 41716,
-      "articleCount": 15,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "94d5750fbff06c391b0053322d5c2e22df6b580da9f7613a723cd4e8adb8cae0",
+      "compressedBytes": 83200,
+      "articleCount": 38,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_space_telescopes",
       "categoryId": "space_telescopes",
       "path": "topics/topic_space_telescopes.json.gz",
-      "sha256": "71773e1a0a489edea3301b9662b3a0cfd5a9bff38a8a36fd8a893d28b8858796",
-      "compressedBytes": 26392,
-      "articleCount": 15,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "62411684ce7d193394e17d75572f175ea832fbb320d8ab625ce61dca92fc8ec4",
+      "compressedBytes": 53771,
+      "articleCount": 28,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_quantum_physics",
       "categoryId": "quantum_physics",
       "path": "topics/topic_quantum_physics.json.gz",
-      "sha256": "2ed6fe0bed3901a98bac59c065ecfbc89ea6f2411de3e5dab5849d991926ba72",
-      "compressedBytes": 44436,
-      "articleCount": 13,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "66df5c542bd017b181da14e93b32654c8596ae456ffcd02595e21c670c8e4f0e",
+      "compressedBytes": 75761,
+      "articleCount": 28,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_aviation_flight",
       "categoryId": "aviation_flight",
       "path": "topics/topic_aviation_flight.json.gz",
-      "sha256": "36be8e9b339d2e2227d7d9a132aab370fc8eceacf84d6c1871a7ee8e36e21958",
-      "compressedBytes": 44121,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "39389c9fed2170597689c5373b2c485defe4566805b51bb3b4a3c86215ae5759",
+      "compressedBytes": 55488,
+      "articleCount": 11,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_deep_oceans",
       "categoryId": "deep_oceans",
       "path": "topics/topic_deep_oceans.json.gz",
-      "sha256": "97d7789089a011e7ad232694ba300b50aebe7f8d7a77d7f69908180dcb86e004",
-      "compressedBytes": 33659,
-      "articleCount": 5,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "77021b08a88c682f8634deb1e473df8c0ccb9824063094353edb940da6ad3d21",
+      "compressedBytes": 49867,
+      "articleCount": 10,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_polar_arctic",
       "categoryId": "polar_arctic",
       "path": "topics/topic_polar_arctic.json.gz",
-      "sha256": "f1568899ea49b66d8607d7882569870728a431e5cbd32b3d79df1c42e2c1c993",
-      "compressedBytes": 47343,
-      "articleCount": 5,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "3f113f384e0a8d91b44e8f2c4f0a36a50d34222042e98caab6f5fe9ed8ce21d8",
+      "compressedBytes": 62262,
+      "articleCount": 11,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_biology_genetics",
       "categoryId": "biology_genetics",
       "path": "topics/topic_biology_genetics.json.gz",
-      "sha256": "1e048c3d88ffa4178717ffa1f0704c045e9838dd711317c93158cabd9ee099d3",
-      "compressedBytes": 29152,
-      "articleCount": 12,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "d946aa0f74ff71f0aab4438ec06f83bf605def94ba1a99c3fe2b070fa2c155fe",
+      "compressedBytes": 47281,
+      "articleCount": 27,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_dinosaurs_fossils",
       "categoryId": "dinosaurs_fossils",
       "path": "topics/topic_dinosaurs_fossils.json.gz",
-      "sha256": "471953b99cd4a5f6b712f81b167eec984334b29f4d52aafe6fab42f2502c9f6f",
-      "compressedBytes": 43032,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "32ee132bf4c84343f160f47f8cdb726c72779897c17c8f2998ac0334ab6d4bd9",
+      "compressedBytes": 61129,
+      "articleCount": 10,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_botany_forests",
       "categoryId": "botany_forests",
       "path": "topics/topic_botany_forests.json.gz",
-      "sha256": "9398010224528c670634ec3e7026a9a65653e61c4688710e19093fd1ddaadb12",
-      "compressedBytes": 29775,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "23f2047d520dd4a98283edbc11e55a40b2cc9da16e5d1eecc1eb813f84e872c2",
+      "compressedBytes": 52053,
+      "articleCount": 12,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_horticulture_fungi",
       "categoryId": "horticulture_fungi",
       "path": "topics/topic_horticulture_fungi.json.gz",
-      "sha256": "533b48cf59067b58273d9f48334410e1eca941e4d0bd5ef723591950823383a6",
-      "compressedBytes": 36697,
-      "articleCount": 6,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "de02fd50834851b68f4237e5cec78e610df4f5eea6bba33e2926d0991bf46216",
+      "compressedBytes": 57532,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_wildlife_safari",
       "categoryId": "wildlife_safari",
       "path": "topics/topic_wildlife_safari.json.gz",
-      "sha256": "9aa0c860dd538f59f9a3304fdf249aea636a263830642eb69d0905846fa4cccd",
-      "compressedBytes": 50664,
-      "articleCount": 9,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "626c82731949d21caf790593f0cf7aef4f9eec0bdb24fb472baa4e5c18019996",
+      "compressedBytes": 68620,
+      "articleCount": 15,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_conservation_forests",
       "categoryId": "conservation_forests",
       "path": "topics/topic_conservation_forests.json.gz",
-      "sha256": "b66ded23c83117769ec0deea2930355e33ed53a00c887b529c6f2e213838dd30",
-      "compressedBytes": 29199,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "47046675a95627a2b7f1e0150c0549562c7cb71eceb5baa6747964f863a8fb0b",
+      "compressedBytes": 40648,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_volcanoes_earth",
       "categoryId": "volcanoes_earth",
       "path": "topics/topic_volcanoes_earth.json.gz",
-      "sha256": "f52eccf4a363eb3f779dd3636d8b694c7612f452bba3c8f0909b4c9aa2f791f0",
-      "compressedBytes": 23890,
-      "articleCount": 5,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "82c97243aa63cde3ef354d1bb2f622341edaa4215a6e5509e094488de58f0e5d",
+      "compressedBytes": 30460,
+      "articleCount": 9,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_climate_weather",
       "categoryId": "climate_weather",
       "path": "topics/topic_climate_weather.json.gz",
-      "sha256": "69f50e323f12dea81008cc6111dcaeb0a131bbabba2e235745c523f5002fdc60",
-      "compressedBytes": 37002,
-      "articleCount": 8,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "14e95046229388a6d1ef1c1d906e0c12f5c0ba72eb47cdf979192317b8f8b3d2",
+      "compressedBytes": 48398,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_ai_computing",
       "categoryId": "ai_computing",
       "path": "topics/topic_ai_computing.json.gz",
-      "sha256": "63644b5b5ac223e760e27fd95873b15f0b515c1f41e64b495009713391f3ca51",
-      "compressedBytes": 47497,
-      "articleCount": 16,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "e6b2dcf92474e75f43a35ff74f99d5420d966a6fbac05ba0fcb726b7e3785e22",
+      "compressedBytes": 73861,
+      "articleCount": 30,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_mathematics_crypto",
       "categoryId": "mathematics_crypto",
       "path": "topics/topic_mathematics_crypto.json.gz",
-      "sha256": "42f5a588c14147460da2c98972c4d79528920c20f01ff53c02c5c8d688db3a86",
-      "compressedBytes": 20663,
-      "articleCount": 5,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "8f55e55e7d363565bd5e40b768fe340a4bbbc1c349254e72f7c915b34157ae8e",
+      "compressedBytes": 43135,
+      "articleCount": 9,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_robotics_engineering",
       "categoryId": "robotics_engineering",
       "path": "topics/topic_robotics_engineering.json.gz",
-      "sha256": "d29413d414eb90738b8d7f63693140bf5ce89b9a4636facd699118045833da99",
-      "compressedBytes": 33266,
-      "articleCount": 10,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "ce338e85ef3caf4984c1fcc67a7d7d6eed95fc80e2425e228b05ab1d65af738f",
+      "compressedBytes": 57757,
+      "articleCount": 25,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_cybersecurity_privacy",
       "categoryId": "cybersecurity_privacy",
       "path": "topics/topic_cybersecurity_privacy.json.gz",
-      "sha256": "c7caf9296b08367ce3854f4f5f448da16d0189870b9a82ebd8cb3fded8ecc855",
-      "compressedBytes": 35282,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "7b9a71e3a7710780e71c4883741316e18858694e60e409747c90f12fb611e66e",
+      "compressedBytes": 64880,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_renewable_energy",
       "categoryId": "renewable_energy",
       "path": "topics/topic_renewable_energy.json.gz",
-      "sha256": "625b484bf543ab0470b7c69c11d41544db3e28559eaa0bb31c4538f17e68e0ab",
-      "compressedBytes": 47145,
-      "articleCount": 12,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "7c401613fde26cb724b47d9d51750e7e6a71ba2f047987988569f20eade949f4",
+      "compressedBytes": 70635,
+      "articleCount": 26,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_inventions_makers",
       "categoryId": "inventions_makers",
       "path": "topics/topic_inventions_makers.json.gz",
-      "sha256": "be780642c2b2d2aada1e921429f3a0a9cdab1ea5a4dce1b642f1fc4bc98e5485",
-      "compressedBytes": 36224,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "55c4ef64607064fda4cec305e0a2d9ef31815647146861161722492bcedf350a",
+      "compressedBytes": 51077,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_architecture_cities",
       "categoryId": "architecture_cities",
       "path": "topics/topic_architecture_cities.json.gz",
-      "sha256": "2d750bcfad7e61345cf7a883f7eef502d5b66614a624f2ee07a1f7ea93143d48",
-      "compressedBytes": 33019,
-      "articleCount": 6,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "2cbaadb02c762c49052bdc6d859749b373f32e9a348a6bd268fac885cd62fd1b",
+      "compressedBytes": 53273,
+      "articleCount": 10,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_medicine_anatomy",
       "categoryId": "medicine_anatomy",
       "path": "topics/topic_medicine_anatomy.json.gz",
-      "sha256": "4abd05e3b871507f8337ba7556fe5f7bd00fdc8d0e76cba1e4d68d994a24b156",
-      "compressedBytes": 25105,
-      "articleCount": 11,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "8922ed9c30e0fcdd16d38e8dba201848ee40534d97d1b881ce289688dea39a30",
+      "compressedBytes": 41892,
+      "articleCount": 26,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_neuroscience_brain",
       "categoryId": "neuroscience_brain",
       "path": "topics/topic_neuroscience_brain.json.gz",
-      "sha256": "5ceae81260b0883a46d9b7e223c543685f7e6c8baaec6ccec59ec888a2687b34",
-      "compressedBytes": 44585,
-      "articleCount": 19,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "2e3a0f8f5c60324158146ea63bdc2728fba4e12f54f1bca719c3165af2368bb5",
+      "compressedBytes": 68870,
+      "articleCount": 38,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_psychology_mind",
       "categoryId": "psychology_mind",
       "path": "topics/topic_psychology_mind.json.gz",
-      "sha256": "4af071d431c52ce7c2950dd31813c3dc91a30272cdaf4f42ac0abb03be0ccf8c",
-      "compressedBytes": 37607,
-      "articleCount": 8,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "987d963b83ebbabd5cb2cb31f2657153110e1af8b76f128b4c7adfd7392f4645",
+      "compressedBytes": 72543,
+      "articleCount": 15,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_behavioral_science",
       "categoryId": "behavioral_science",
       "path": "topics/topic_behavioral_science.json.gz",
-      "sha256": "6c2ec7b182a1c8a6609087cc9c6e83668d9f199716f75dc8e67710f1cb72e333",
-      "compressedBytes": 41333,
-      "articleCount": 14,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "0320d2795eb5680ca7a7843b655a29cb8941f55af1b155a87ed6ae3d91f1ea87",
+      "compressedBytes": 74140,
+      "articleCount": 32,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_nutrition_metabolism",
       "categoryId": "nutrition_metabolism",
       "path": "topics/topic_nutrition_metabolism.json.gz",
-      "sha256": "cf3d2332b61b335e95e780e3e9a0e7635d337ea0628fd73eaeb879a5b05bab6f",
-      "compressedBytes": 34095,
-      "articleCount": 18,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "0220b42677599abbc718a40c2fab5d5400aad2e5283bc24b95b092cc02d13f1b",
+      "compressedBytes": 64341,
+      "articleCount": 34,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_ancient_history",
       "categoryId": "ancient_history",
       "path": "topics/topic_ancient_history.json.gz",
-      "sha256": "1ff089ff7a6325fb7f8b7248a7305203e7e06ad68b79fc6619bb16e52dc42031",
-      "compressedBytes": 61984,
-      "articleCount": 9,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "94844e6745ce379ad909f6daa5bc5709eb6d9642a33f4247d685bdb643c9f9c6",
+      "compressedBytes": 84492,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_indian_asian_heritage",
       "categoryId": "indian_asian_heritage",
       "path": "topics/topic_indian_asian_heritage.json.gz",
-      "sha256": "e9922c8eb82378d60d0b5483de66652de6968bef1167e91f874da0188d6f97aa",
-      "compressedBytes": 39019,
-      "articleCount": 4,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "7a37b8bee57d1804d68bdcf624bb278becc4b8848c7e7b57fe9924b01e908123",
+      "compressedBytes": 49854,
+      "articleCount": 9,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_archaeology_ruins",
       "categoryId": "archaeology_ruins",
       "path": "topics/topic_archaeology_ruins.json.gz",
-      "sha256": "7655e453d84cba88a510e06a8994cd158e06db76f178bdaefa3d7f70df396dc8",
-      "compressedBytes": 36907,
-      "articleCount": 8,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "500f4d4018caeb5ff2518cce1fd4ce674ef858983e916c927729806ec98ba107",
+      "compressedBytes": 49502,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_maritime_pioneers",
       "categoryId": "maritime_pioneers",
       "path": "topics/topic_maritime_pioneers.json.gz",
-      "sha256": "cf794ad675531624f4b5a08125a2334b93af3c1ea942371a46d16d3f244c2ba0",
-      "compressedBytes": 45631,
-      "articleCount": 9,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "8990900dec702c97c7a4bbc193b2b6bde72b8345e590c278b01ebd091e4378bd",
+      "compressedBytes": 67844,
+      "articleCount": 16,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_world_geography",
       "categoryId": "world_geography",
       "path": "topics/topic_world_geography.json.gz",
-      "sha256": "88ae4b1b248631a10bcb0a26540e2d7683071fe7e3d062f8b476d7872bd4f094",
-      "compressedBytes": 29493,
-      "articleCount": 5,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "ee31db5cfccd4296e95cc0841cb12868bffdfe2e0b978c1b2dd4fac994f49b6a",
+      "compressedBytes": 36012,
+      "articleCount": 9,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_mythology_folklore",
       "categoryId": "mythology_folklore",
       "path": "topics/topic_mythology_folklore.json.gz",
-      "sha256": "08ea0dcb75bdecd4706f87029625d6c954cfff7253e77ffc8702b09daf393946",
-      "compressedBytes": 30816,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "aa40e99f0246801c8937e7328bdd8ea8c9e033b93b01b40d19d23b4f15cac265",
+      "compressedBytes": 50274,
+      "articleCount": 10,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_world_mythology_epics",
       "categoryId": "world_mythology_epics",
       "path": "topics/topic_world_mythology_epics.json.gz",
-      "sha256": "b65da54a7be67a55b5269a3f6b07dbbd04efadb7ce389160723a6c69599c0d95",
-      "compressedBytes": 33063,
-      "articleCount": 9,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "0abdeaafebd6866525ee52f61ab050e64dba7a38169f36a06009d4f0d8acdd67",
+      "compressedBytes": 49923,
+      "articleCount": 16,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_classic_literature",
       "categoryId": "classic_literature",
       "path": "topics/topic_classic_literature.json.gz",
-      "sha256": "32bb6faf8d6610ffe9ad6c8882eb783fccd2d5a61174fda81fe90ddd3aa18e78",
-      "compressedBytes": 1062,
-      "articleCount": 1,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "9cd73a2f40a8bc126152547da6bb5b659c16756f01afb58c3edee179de6ceedb",
+      "compressedBytes": 11321,
+      "articleCount": 2,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_mystery_detective",
@@ -788,127 +788,127 @@
       "id": "topic_linguistics_writing",
       "categoryId": "linguistics_writing",
       "path": "topics/topic_linguistics_writing.json.gz",
-      "sha256": "de45e556788dae0e5639e5ce7dba5621fbdb2b4ea0653e2e5a09b4d60af231ff",
-      "compressedBytes": 48515,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "a2af80e6a22aa1544528b25925c9a30dbaffa2c1bbd64e934b3fd61cfc5585b0",
+      "compressedBytes": 74237,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_journalism_print",
       "categoryId": "journalism_print",
       "path": "topics/topic_journalism_print.json.gz",
-      "sha256": "adb10c2e3ef6d0be1b6c2e3dc91d2fdf1686f2bd6a882495ff093dd441133958",
-      "compressedBytes": 19857,
-      "articleCount": 6,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "65b4f20af6718d9fa24b7f2aad9c282804e1881ec2b91f20817a24ef0422eb9c",
+      "compressedBytes": 38137,
+      "articleCount": 11,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_art_cinema",
       "categoryId": "art_cinema",
       "path": "topics/topic_art_cinema.json.gz",
-      "sha256": "46395172871df8937ff8c220696b11dddc4744d359e8ef30026fd5a047ccdb0f",
-      "compressedBytes": 32412,
-      "articleCount": 6,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "631454a182d3e95e0e94a4f5a5eed03a6d8e58935882ae989ddab586657c36b1",
+      "compressedBytes": 58192,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_cinema_stagecraft",
       "categoryId": "cinema_stagecraft",
       "path": "topics/topic_cinema_stagecraft.json.gz",
-      "sha256": "45cd2cb0dfcef2e3ba64c5faabe32a3284d2c577262cb306fc6f581f44ae3198",
-      "compressedBytes": 30386,
-      "articleCount": 6,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "4b806b63586792a2cf6857ddb5f603307fc982b32836cbb796226b929a386987",
+      "compressedBytes": 42962,
+      "articleCount": 9,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_photography_design",
       "categoryId": "photography_design",
       "path": "topics/topic_photography_design.json.gz",
-      "sha256": "692b1b0baab1c71a517a901268621eacce8a104dbb579238b4070fd75653b12a",
-      "compressedBytes": 38162,
-      "articleCount": 8,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "f9753d635cfb8df60f0df732736738a0928c5b396f95e0e6739fd9f0ad52f4be",
+      "compressedBytes": 57511,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_music_rhythm",
       "categoryId": "music_rhythm",
       "path": "topics/topic_music_rhythm.json.gz",
-      "sha256": "bbbb5ef47b72cfe21c1644d0952d8ccc428a090f18c8eb8278bff4dcd94858e4",
-      "compressedBytes": 31272,
-      "articleCount": 6,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "61dcdb7e96aba2b7ee9d35e8d321d0d2fd8294e791cbec53831cec9566ef4b88",
+      "compressedBytes": 59032,
+      "articleCount": 11,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_philosophy_ethics",
       "categoryId": "philosophy_ethics",
       "path": "topics/topic_philosophy_ethics.json.gz",
-      "sha256": "4cbced19bdbac64963fd36ec7078911c972593c18aa8d944dd29074e160ba603",
-      "compressedBytes": 34768,
-      "articleCount": 8,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "1269f6b642ce7a1d673e1b3eeba83d9f11be4eadd7b058cf5bb1f63b500ee607",
+      "compressedBytes": 57827,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_law_civics_diplomacy",
       "categoryId": "law_civics_diplomacy",
       "path": "topics/topic_law_civics_diplomacy.json.gz",
-      "sha256": "24d95c1e993ebe0404f1a0061ad387b869c8550ef406b50db66446b20f71f694",
-      "compressedBytes": 47568,
-      "articleCount": 6,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "822d2e86d628453df8ff710bb950da49f64e3390c4a2d3fa166652b8740d62aa",
+      "compressedBytes": 67076,
+      "articleCount": 9,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_economics_trade",
       "categoryId": "economics_trade",
       "path": "topics/topic_economics_trade.json.gz",
-      "sha256": "f1b7063e9756cb8d5127cd39412bab2d620b03a27d1d4fa253ec39b72ae905c8",
-      "compressedBytes": 45433,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "7dcdc630be456f8c43475cf3e5f2e4a896ce9021c42bb1aa65e22e3455ba1fb3",
+      "compressedBytes": 66570,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_finance_monetary_history",
       "categoryId": "finance_monetary_history",
       "path": "topics/topic_finance_monetary_history.json.gz",
-      "sha256": "2259b0a8f0ed22b43e3b28fded354ae6dc6071a23460519a3aa8c4591231f026",
-      "compressedBytes": 36086,
-      "articleCount": 8,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "67667f06e1f5c24d4b5f930f6d61d6030fd792c0bea31d5eb7296f513a5d8530",
+      "compressedBytes": 54581,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_sociology_cities",
       "categoryId": "sociology_cities",
       "path": "topics/topic_sociology_cities.json.gz",
-      "sha256": "96dc23e5724747de23a585d5b0edf1823be5c26e7fa11ada40fde20a51963a52",
-      "compressedBytes": 19545,
-      "articleCount": 5,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "5d3df3dc1d420fe49d772cf4b99d8006839ca95b239309fa979805f0276f225a",
+      "compressedBytes": 31894,
+      "articleCount": 10,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_education_pedagogy",
       "categoryId": "education_pedagogy",
       "path": "topics/topic_education_pedagogy.json.gz",
-      "sha256": "ff129e27b0daae3539246b60658e2381d7eda631a52adf04cba4bd85879cf8fa",
-      "compressedBytes": 48022,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "f72b2751cd66032808f2ff95a13b32b35dbec71333aaf5aa97bb78f2cae464e5",
+      "compressedBytes": 65937,
+      "articleCount": 12,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_culinary_spices",
       "categoryId": "culinary_spices",
       "path": "topics/topic_culinary_spices.json.gz",
-      "sha256": "3028678703b6b2ce2ec76d4316212ec792e3b9b1870d61999d90cc8f03ca9683",
-      "compressedBytes": 40541,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "82cb7f823f7c8ac36b7464f5c614b9faaec3edb39473ec30f246b63ead146227",
+      "compressedBytes": 52615,
+      "articleCount": 11,
+      "latestPublishedDate": "2026-12-20"
     },
     {
       "id": "topic_sports_olympics",
       "categoryId": "sports_olympics",
       "path": "topics/topic_sports_olympics.json.gz",
-      "sha256": "5f1fd1402301277b906ae9eb6ad7b11dc46e7ddb4bd9a71787fa1f1dbc9e8277",
-      "compressedBytes": 45305,
-      "articleCount": 8,
-      "latestPublishedDate": "2026-12-18"
+      "sha256": "5077c619dcbf631198b857b10e9f8a6f8441d6b3a1cb00319cbd1eea2963df4d",
+      "compressedBytes": 72273,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-20"
     }
   ],
   "levelBatches": [
