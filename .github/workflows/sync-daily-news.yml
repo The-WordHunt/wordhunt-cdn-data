@@ -3,6 +3,7 @@ name: WordHunt Daily News CDN Sync
 on:
   schedule:
     # Runs daily at 23:30 UTC (05:00 AM IST) to refresh the 15-day rolling news window
+    # Tip: GitHub Actions can queue-delay :00/:30 slots; use '17 23 * * *' (04:47 AM IST) for closer-to-5AM runs
     - cron: '30 23 * * *'
   workflow_dispatch:
     inputs:
@@ -23,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # Override via repo variable WORDHUNT_TOOLS_REPO if forked
-      APP_TOOLS_REPO: ${{ vars.WORDHUNT_TOOLS_REPO || 'chaptain-chamerica/WordHunt' }}
+      APP_TOOLS_REPO: ${{ vars.WORDHUNT_TOOLS_REPO || 'The-WordHunt/WordHunt' }}
       RETENTION_DAYS: ${{ github.event.inputs.retention_days || '15' }}
 
     steps:
