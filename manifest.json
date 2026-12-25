@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026.12.24.1",
-  "generatedAtUtc": "2026-12-24T03:36:03Z",
-  "newsUpdatedAtUtc": "2026-12-24T03:35:47Z",
+  "contentVersion": "2026.12.25.1",
+  "generatedAtUtc": "2026-12-25T03:18:38Z",
+  "newsUpdatedAtUtc": "2026-12-25T03:18:20Z",
   "newsRetentionDays": 15,
   "dictionaryPacks": [
     {
@@ -219,124 +219,124 @@
       "id": "news_top_headlines",
       "categoryId": "news_top_headlines",
       "path": "news/news_top_headlines.json.gz",
-      "sha256": "df89b30ad426190940ab2ed56f8aaad23fbf7d0f5a53266717abdf54f87d8ec8",
-      "compressedBytes": 17216,
-      "articleCount": 36,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "5cd54be30be6e77c160aecc89a2802bd145238f9a7a3e5013b1d34b0d3ff270b",
+      "compressedBytes": 18071,
+      "articleCount": 38,
+      "latestPublishedDate": "2026-12-25"
     },
     {
       "id": "news_world_affairs",
       "categoryId": "news_world_affairs",
       "path": "news/news_world_affairs.json.gz",
-      "sha256": "d15b93bf99009d975c21f3a5b9d599bcbaeadf15a9094450ba03a2f50e7b2088",
-      "compressedBytes": 17259,
-      "articleCount": 36,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "495b6823e86c683b5b70241cf5ef0757768c5c4cccae8fa860547c34bcf488b9",
+      "compressedBytes": 18115,
+      "articleCount": 38,
+      "latestPublishedDate": "2026-12-25"
     },
     {
       "id": "news_global_summits",
       "categoryId": "news_global_summits",
       "path": "news/news_global_summits.json.gz",
-      "sha256": "8c13463fcf547094bedff26862a04d1fefc0de7375feb746772ca629c27ad289",
-      "compressedBytes": 17246,
-      "articleCount": 36,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "b8c2102577b3da2718b6aa3e66517b6910676f7291fdb01b384ea63767978529",
+      "compressedBytes": 18078,
+      "articleCount": 38,
+      "latestPublishedDate": "2026-12-25"
     },
     {
       "id": "news_india_dispatches",
       "categoryId": "news_india_dispatches",
       "path": "news/news_india_dispatches.json.gz",
-      "sha256": "d10ceeeb23229b66ac369ff7268495e4fda8ac9b5ab02ec58b60524d3d01835f",
-      "compressedBytes": 6462,
-      "articleCount": 12,
-      "latestPublishedDate": "2026-12-19"
+      "sha256": "c933641fbe5b6bdfc8af390de8377e982a5fbd59e7eaacdf131c921304a432aa",
+      "compressedBytes": 7617,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_asia_pacific",
       "categoryId": "news_asia_pacific",
       "path": "news/news_asia_pacific.json.gz",
-      "sha256": "7487c70bdc0f9ac5e9e274434f73fa5c707398ea353fc02590df40c50283e089",
-      "compressedBytes": 6443,
-      "articleCount": 12,
-      "latestPublishedDate": "2026-12-19"
+      "sha256": "2a9fa2d4d1d6819e00f58516e7e18934f1282c4235559b976cab0727ffd11cd2",
+      "compressedBytes": 7627,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_tech_ai",
       "categoryId": "news_tech_ai",
       "path": "news/news_tech_ai.json.gz",
-      "sha256": "0d0620884978421ca286aaf29e70326a56365feaf6ce7e0599dddb606bc34117",
-      "compressedBytes": 50315,
-      "articleCount": 44,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "fb09b0bf91c4466925a92c3fa612f4b28866ecd3c538116e11308fe477ab49c3",
+      "compressedBytes": 38480,
+      "articleCount": 40,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_cyber_hardware",
       "categoryId": "news_cyber_hardware",
       "path": "news/news_cyber_hardware.json.gz",
-      "sha256": "988ee1d8f9558e704dbc85dc6eef8d18b65078b2f6e3b17ce77bb9cb3a53e937",
-      "compressedBytes": 50329,
-      "articleCount": 44,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "b61131dc50239643d7a78ca0059530af6b141499a9741030c502be73ea3f8008",
+      "compressedBytes": 38530,
+      "articleCount": 40,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_digital_culture",
       "categoryId": "news_digital_culture",
       "path": "news/news_digital_culture.json.gz",
-      "sha256": "fbce3f444a154950731b948030e031f7f6cf4f8e1081c6baff76fce783927fa9",
-      "compressedBytes": 50308,
-      "articleCount": 44,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "6c8f48e1fde5ca5edd46a7b51b78bced0e2df985610f937e33411c1bcb723319",
+      "compressedBytes": 38580,
+      "articleCount": 40,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_space_missions",
       "categoryId": "news_space_missions",
       "path": "news/news_space_missions.json.gz",
-      "sha256": "03981cfdeb489255404c9a813ca90c8d1f89cd44db468ad36d03403ed65b16e1",
-      "compressedBytes": 50359,
-      "articleCount": 39,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "607ccca49175df06e24b2a0028d40e0975afa9b6ef9a9d4356ca4c86871e653e",
+      "compressedBytes": 54138,
+      "articleCount": 42,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_science_discoveries",
       "categoryId": "news_science_discoveries",
       "path": "news/news_science_discoveries.json.gz",
-      "sha256": "96544ef521484070462bf5f2ac361efd6d4dbee5b78dce935f12244adb32c344",
-      "compressedBytes": 50484,
-      "articleCount": 39,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "2ee2734dd1b4511643fb86f0eb793fcacaaa2cc04aea6225f54fb998ad99a903",
+      "compressedBytes": 54214,
+      "articleCount": 42,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_physics_materials",
       "categoryId": "news_physics_materials",
       "path": "news/news_physics_materials.json.gz",
-      "sha256": "2132342cffd80c676925a9577ce405a01b85b166b549f467a52a534f016481a3",
-      "compressedBytes": 50236,
-      "articleCount": 39,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "4486b40f6aa23a8928a674f3cdb3a383916dcb343e762279a1a0b31e39e9dda8",
+      "compressedBytes": 53993,
+      "articleCount": 42,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_business_economy",
       "categoryId": "news_business_economy",
       "path": "news/news_business_economy.json.gz",
-      "sha256": "e5246855293fceb1de3047ed6ce060765737d7c60f3c3dbb357246faf55c31f8",
-      "compressedBytes": 19822,
-      "articleCount": 40,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "5f3f24381c8e9d09ab663eb47c310deb10beadcabd0aaa781e202a777ec78967",
+      "compressedBytes": 21136,
+      "articleCount": 43,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_markets_finance",
       "categoryId": "news_markets_finance",
       "path": "news/news_markets_finance.json.gz",
-      "sha256": "220182904462f01eb22460ea678a02fa074990e1960acef365155335b33f2042",
-      "compressedBytes": 5998,
-      "articleCount": 8,
-      "latestPublishedDate": "2026-12-22"
+      "sha256": "cb3fca841ebc9e35136d820aeceaa3ce7e2222eb98cdf50b83d7b3dc2817f019",
+      "compressedBytes": 6581,
+      "articleCount": 9,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_education_careers",
       "categoryId": "news_education_careers",
       "path": "news/news_education_careers.json.gz",
-      "sha256": "3031453294eecc50ba23cbffffe1dd2d4cda3276414b6567c1adfbd7fe18ede7",
+      "sha256": "d418af57ed29a4bd0c0ca09ef66b623c318f002d89d9aa201f9d6d226c62be93",
       "compressedBytes": 5689,
       "articleCount": 8,
       "latestPublishedDate": "2026-12-23"
@@ -345,43 +345,43 @@
       "id": "news_climate_energy",
       "categoryId": "news_climate_energy",
       "path": "news/news_climate_energy.json.gz",
-      "sha256": "70d0a566b6a8d2316d50657a4a3be61820e23f1890200b9859541000c970c0e3",
-      "compressedBytes": 4611,
-      "articleCount": 7,
-      "latestPublishedDate": "2026-12-21"
+      "sha256": "6ff1167396994f50c10ef4f9dd2a086c9afcdc6f7a57d0cfd6100473d203c1b1",
+      "compressedBytes": 5028,
+      "articleCount": 8,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_clean_energy",
       "categoryId": "news_clean_energy",
       "path": "news/news_clean_energy.json.gz",
-      "sha256": "b46b6868a78486f72258dcc2647c149883febee24a48ad9e3bce5de43ba6de91",
-      "compressedBytes": 42407,
-      "articleCount": 56,
+      "sha256": "6bfcba74656c79cbaf033c5ff2a262a9331644f9b132f83178bc25cb1bf3627b",
+      "compressedBytes": 49748,
+      "articleCount": 66,
       "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_nature_wildlife",
       "categoryId": "news_nature_wildlife",
       "path": "news/news_nature_wildlife.json.gz",
-      "sha256": "923f70310d7b906e5eeee60cc52b77b81f5abdfd4e0e900b47cc47a9a7f98e85",
-      "compressedBytes": 45806,
-      "articleCount": 63,
+      "sha256": "213dbdebd37938733de5ddbbdc2f2cdf394aad2604857617778fe3ca04f370ca",
+      "compressedBytes": 54033,
+      "articleCount": 75,
       "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_food_harvest",
       "categoryId": "news_food_harvest",
       "path": "news/news_food_harvest.json.gz",
-      "sha256": "da0560e0bd6b0dd5df6a04ebb5293c65b1bde70271f1172bfec86a6af86df529",
-      "compressedBytes": 46106,
-      "articleCount": 63,
+      "sha256": "32abdc7557e6427f97a7c41710bca633fb15303c300969eac620a880f594bc54",
+      "compressedBytes": 54100,
+      "articleCount": 74,
       "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_culture_arts",
       "categoryId": "news_culture_arts",
       "path": "news/news_culture_arts.json.gz",
-      "sha256": "17ebae36929efddb3a9ef542e2f30143eeefa14a6f8b136555c6aa36045f258d",
+      "sha256": "60b3d39526154e85444458742d6d938c177e17bab732ef88b8d194077285b5a0",
       "compressedBytes": 28187,
       "articleCount": 45,
       "latestPublishedDate": "2026-12-23"
@@ -390,73 +390,73 @@
       "id": "news_books_ideas",
       "categoryId": "news_books_ideas",
       "path": "news/news_books_ideas.json.gz",
-      "sha256": "60e7e24580004f27e731f7b88178979492984fb5e261484d8dc8601154997b91",
-      "compressedBytes": 17873,
-      "articleCount": 24,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "b33650acd3cc8c266edd5a75b731bab545054283f90f65e8054809f59e9712cd",
+      "compressedBytes": 18224,
+      "articleCount": 25,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_travel_cities",
       "categoryId": "news_travel_cities",
       "path": "news/news_travel_cities.json.gz",
-      "sha256": "7605a8b3d54c9b88b015c9d215ccb6f9c6b954e67098fab046a52cc3b4a93edf",
-      "compressedBytes": 8889,
-      "articleCount": 15,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "336593cccc89fee6978f38e1afafe36f96bf3b644a9677a9f4bbb7c44ed2154b",
+      "compressedBytes": 9415,
+      "articleCount": 16,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_archaeology_finds",
       "categoryId": "news_archaeology_finds",
       "path": "news/news_archaeology_finds.json.gz",
-      "sha256": "db21832404076a1ee81f0298e5856ff267425e0087cddb32ca9e5e4300247891",
-      "compressedBytes": 6620,
-      "articleCount": 11,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "8a8d030f29609dd1ad7802a5f55d0631ff33f43dc766c99b24868ba5574452cb",
+      "compressedBytes": 7020,
+      "articleCount": 12,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_law_policy",
       "categoryId": "news_law_policy",
       "path": "news/news_law_policy.json.gz",
-      "sha256": "1e887ee219e29b42df8a760719288164d522a427869adf225ddf0d38c9ea098f",
-      "compressedBytes": 4310,
-      "articleCount": 7,
+      "sha256": "799e364729c250a6a374dff3abc08dd5fb8916c51ffe98a5fd732bf300c89efb",
+      "compressedBytes": 3856,
+      "articleCount": 6,
       "latestPublishedDate": "2026-12-23"
     },
     {
       "id": "news_sports_world",
       "categoryId": "news_sports_world",
       "path": "news/news_sports_world.json.gz",
-      "sha256": "fb836d5c3c6020bdbc5a58457ad0d6359d2d10c97e5c095643d566cd3fe55d4c",
-      "compressedBytes": 29507,
-      "articleCount": 60,
-      "latestPublishedDate": "2026-12-23"
+      "sha256": "0cd2b486d3d87a4a6ea050d396b6b2a2491224941ac32461812ec3dd878bbbcc",
+      "compressedBytes": 35057,
+      "articleCount": 70,
+      "latestPublishedDate": "2026-12-24"
     },
     {
       "id": "news_gaming_esports",
       "categoryId": "news_gaming_esports",
       "path": "news/news_gaming_esports.json.gz",
-      "sha256": "9bbee3ffaab5d3bf6676b4e52186133ef1f14e46d80cba340d61fd675fc0ec1f",
-      "compressedBytes": 11013,
-      "articleCount": 18,
+      "sha256": "7dda0c1162644ddac037b062bec74f16c6e75e9f341c36fd0a09cdfe89d1675e",
+      "compressedBytes": 10324,
+      "articleCount": 17,
       "latestPublishedDate": "2026-12-23"
     },
     {
       "id": "daily_edition",
       "categoryId": "daily_edition",
       "path": "news/daily_edition.json.gz",
-      "sha256": "49cf2e6c4a8e9d4f909611793b48917845def45f956b2aba2979146a15c0a563",
-      "compressedBytes": 37223,
+      "sha256": "cd8b831327d3ee2ae5312a565da331afc03911c2e26941dc434ecb1c80b6f512",
+      "compressedBytes": 36926,
       "articleCount": 45,
-      "latestPublishedDate": "2026-12-24"
+      "latestPublishedDate": "2026-12-25"
     },
     {
       "id": "daily_deep_read",
       "categoryId": "daily_deep_read",
       "path": "news/daily_deep_read.json.gz",
-      "sha256": "1ae9142f4775f7030d33145d7de9a019bcc69ce080b901e21667ed49b7ed3c99",
-      "compressedBytes": 219488,
+      "sha256": "da4d0e8e81f4f93b7882ca7bb06a3bff991a250e152e99370f2746a54e3e0f3a",
+      "compressedBytes": 225398,
       "articleCount": 30,
-      "latestPublishedDate": "2026-12-24"
+      "latestPublishedDate": "2026-12-25"
     }
   ],
   "topicPacks": [
