@@ -239,6 +239,32 @@
       "status": "PASS"
     },
     {
+      "slug": "business_administration",
+      "heading": "Business Administration",
+      "theme": "HISTORY",
+      "path": "extra_topics/business_administration.json.gz",
+      "sha256": "3158c9b87ad1dad06dcf0f24eadfa624ab9ba3c35a8f5abd4c660747b7581116",
+      "compressedBytes": 398606,
+      "passageCount": 110,
+      "minWords": 567,
+      "maxWords": 9447,
+      "avgReadabilityScore": 75.34,
+      "status": "PASS"
+    },
+    {
+      "slug": "business_and_entrepreneurship",
+      "heading": "Business and Entrepreneurship",
+      "theme": "HISTORY",
+      "path": "extra_topics/business_and_entrepreneurship.json.gz",
+      "sha256": "a1e93c2c0cf1ffcd84f726879adde7d980a0c4b6c872f8ec0399ca0ab91b6295",
+      "compressedBytes": 428321,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 8047,
+      "avgReadabilityScore": 74.37,
+      "status": "PASS"
+    },
+    {
       "slug": "calligraphy",
       "heading": "Calligraphy",
       "theme": "LITERATURE",
@@ -288,6 +314,19 @@
       "minWords": 554,
       "maxWords": 8619,
       "avgReadabilityScore": 68.86,
+      "status": "PASS"
+    },
+    {
+      "slug": "cartography",
+      "heading": "Cartography",
+      "theme": "LITERATURE",
+      "path": "extra_topics/cartography.json.gz",
+      "sha256": "7704d3e0ea787fc661d8033074de0e11395516060c575cf7ca2c6574c8545022",
+      "compressedBytes": 398364,
+      "passageCount": 110,
+      "minWords": 555,
+      "maxWords": 6603,
+      "avgReadabilityScore": 75.48,
       "status": "PASS"
     },
     {
@@ -392,6 +431,19 @@
       "minWords": 566,
       "maxWords": 7362,
       "avgReadabilityScore": 72.89,
+      "status": "PASS"
+    },
+    {
+      "slug": "constitutionalism",
+      "heading": "Constitutionalism",
+      "theme": "HISTORY",
+      "path": "extra_topics/constitutionalism.json.gz",
+      "sha256": "46cac2349e352e1d315d4831a775e2f54816cf6919df28a4ed5f5eacdf72b1ec",
+      "compressedBytes": 613468,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 9454,
+      "avgReadabilityScore": 70.43,
       "status": "PASS"
     },
     {
@@ -785,6 +837,58 @@
       "status": "PASS"
     },
     {
+      "slug": "federalism",
+      "heading": "Federalism",
+      "theme": "HISTORY",
+      "path": "extra_topics/federalism.json.gz",
+      "sha256": "c9085cbdb6b87fcb10581fdb8dfe8b3e3c4adb6ae98861a6a215d7a54fc74487",
+      "compressedBytes": 414327,
+      "passageCount": 110,
+      "minWords": 563,
+      "maxWords": 9456,
+      "avgReadabilityScore": 72.8,
+      "status": "PASS"
+    },
+    {
+      "slug": "feminism",
+      "heading": "Feminism",
+      "theme": "HISTORY",
+      "path": "extra_topics/feminism.json.gz",
+      "sha256": "ead596230e62585094e4f5bcf70ae7cbd830c111d7a8c16566b14f2240e1adf7",
+      "compressedBytes": 584596,
+      "passageCount": 110,
+      "minWords": 559,
+      "maxWords": 9984,
+      "avgReadabilityScore": 72.26,
+      "status": "PASS"
+    },
+    {
+      "slug": "fine_arts",
+      "heading": "Fine Arts",
+      "theme": "LITERATURE",
+      "path": "extra_topics/fine_arts.json.gz",
+      "sha256": "2ad61bac6134d38a7447118944bb26951d5aa3d87cce57b874b99a4f5addf318",
+      "compressedBytes": 538685,
+      "passageCount": 110,
+      "minWords": 554,
+      "maxWords": 7714,
+      "avgReadabilityScore": 72.58,
+      "status": "PASS"
+    },
+    {
+      "slug": "folklore",
+      "heading": "Folklore",
+      "theme": "LITERATURE",
+      "path": "extra_topics/folklore.json.gz",
+      "sha256": "a2f01d50d09a615473ce2228262461b09d7979df3542c0c5c3b9ea4d3feb7855",
+      "compressedBytes": 426896,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 7322,
+      "avgReadabilityScore": 76.92,
+      "status": "PASS"
+    },
+    {
       "slug": "food",
       "heading": "Food",
       "theme": "WORLD",
@@ -795,6 +899,19 @@
       "minWords": 573,
       "maxWords": 7802,
       "avgReadabilityScore": 76.2,
+      "status": "PASS"
+    },
+    {
+      "slug": "forensics",
+      "heading": "Forensics",
+      "theme": "HISTORY",
+      "path": "extra_topics/forensics.json.gz",
+      "sha256": "6118d77184ed3943a526e4d57da8292d0e540abd016592ee1a9aa225bb773030",
+      "compressedBytes": 714521,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9741,
+      "avgReadabilityScore": 70.68,
       "status": "PASS"
     },
     {
@@ -902,6 +1019,19 @@
       "status": "PASS"
     },
     {
+      "slug": "grammar_and_composition",
+      "heading": "Grammar and Composition",
+      "theme": "LITERATURE",
+      "path": "extra_topics/grammar_and_composition.json.gz",
+      "sha256": "cebbda126821cde37bc357b63bbd993ce1fa8c530ff1c5bb2b0265dfd7b365bf",
+      "compressedBytes": 433134,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9175,
+      "avgReadabilityScore": 72.63,
+      "status": "PASS"
+    },
+    {
       "slug": "graphic_design_and_typography",
       "heading": "Graphic Design and Typography",
       "theme": "LITERATURE",
@@ -928,6 +1058,19 @@
       "status": "PASS"
     },
     {
+      "slug": "heraldry",
+      "heading": "Heraldry",
+      "theme": "HISTORY",
+      "path": "extra_topics/heraldry.json.gz",
+      "sha256": "f15bdde630d0cd540dd4a8ef737a9369c296c7ee0e4164a6ac758c6ff4445ec3",
+      "compressedBytes": 349267,
+      "passageCount": 110,
+      "minWords": 554,
+      "maxWords": 9053,
+      "avgReadabilityScore": 74.42,
+      "status": "PASS"
+    },
+    {
       "slug": "highways",
       "heading": "Highways",
       "theme": "TECHNOLOGY",
@@ -941,6 +1084,19 @@
       "status": "PASS"
     },
     {
+      "slug": "historiography",
+      "heading": "Historiography",
+      "theme": "HISTORY",
+      "path": "extra_topics/historiography.json.gz",
+      "sha256": "9ffa039e16e15923c901975786d3ecf86c8c128e0f7387365c511809fd3a4a9f",
+      "compressedBytes": 743858,
+      "passageCount": 110,
+      "minWords": 580,
+      "maxWords": 9972,
+      "avgReadabilityScore": 71.12,
+      "status": "PASS"
+    },
+    {
       "slug": "history",
       "heading": "History",
       "theme": "HISTORY",
@@ -951,6 +1107,19 @@
       "minWords": 595,
       "maxWords": 9989,
       "avgReadabilityScore": 71.56,
+      "status": "PASS"
+    },
+    {
+      "slug": "history_of_art_and_aesthetics",
+      "heading": "History of Art and Aesthetics",
+      "theme": "LITERATURE",
+      "path": "extra_topics/history_of_art_and_aesthetics.json.gz",
+      "sha256": "6578ad12424f3786ba309c08f87ddcc25be494c4bdee037499c9bf6d5afd1fdc",
+      "compressedBytes": 421342,
+      "passageCount": 110,
+      "minWords": 554,
+      "maxWords": 9849,
+      "avgReadabilityScore": 72.5,
       "status": "PASS"
     },
     {
@@ -1071,6 +1240,19 @@
       "status": "PASS"
     },
     {
+      "slug": "international_relations",
+      "heading": "International Relations",
+      "theme": "HISTORY",
+      "path": "extra_topics/international_relations.json.gz",
+      "sha256": "8d8bae4089a6d4e0252a7e1e7c1c418a45924444bc353179db3d3921210483c5",
+      "compressedBytes": 540177,
+      "passageCount": 109,
+      "minWords": 552,
+      "maxWords": 9459,
+      "avgReadabilityScore": 70.7,
+      "status": "PASS"
+    },
+    {
       "slug": "jewelry",
       "heading": "Jewelry",
       "theme": "LITERATURE",
@@ -1081,6 +1263,19 @@
       "minWords": 550,
       "maxWords": 9543,
       "avgReadabilityScore": 75.71,
+      "status": "PASS"
+    },
+    {
+      "slug": "journeys",
+      "heading": "Journeys",
+      "theme": "WORLD",
+      "path": "extra_topics/journeys.json.gz",
+      "sha256": "f92db0d8034adfc74f9877b496d1aa25cc94eeba78821dcab443ed7c16f66670",
+      "compressedBytes": 484484,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 9562,
+      "avgReadabilityScore": 74.51,
       "status": "PASS"
     },
     {
@@ -1159,6 +1354,32 @@
       "minWords": 550,
       "maxWords": 9489,
       "avgReadabilityScore": 79.02,
+      "status": "PASS"
+    },
+    {
+      "slug": "labor",
+      "heading": "Labor",
+      "theme": "HISTORY",
+      "path": "extra_topics/labor.json.gz",
+      "sha256": "36c6c384159bcdc6ba25dd3c0dd143bef479153a9768d5d2d115cd6305543d8b",
+      "compressedBytes": 422360,
+      "passageCount": 110,
+      "minWords": 555,
+      "maxWords": 6424,
+      "avgReadabilityScore": 75.27,
+      "status": "PASS"
+    },
+    {
+      "slug": "languages",
+      "heading": "Languages",
+      "theme": "LITERATURE",
+      "path": "extra_topics/languages.json.gz",
+      "sha256": "78c787035743b642594d255ea0635e39a7039836829ee203623ea43a12a991b6",
+      "compressedBytes": 464546,
+      "passageCount": 108,
+      "minWords": 553,
+      "maxWords": 8789,
+      "avgReadabilityScore": 73.65,
       "status": "PASS"
     },
     {
@@ -1331,6 +1552,19 @@
       "status": "PASS"
     },
     {
+      "slug": "navigation",
+      "heading": "Navigation",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/navigation.json.gz",
+      "sha256": "c7be4c89e8034cb308885d756944b50597b8eac9b538a69c4625ba3d1d8cb648",
+      "compressedBytes": 491372,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 9461,
+      "avgReadabilityScore": 72.91,
+      "status": "PASS"
+    },
+    {
       "slug": "neurology",
       "heading": "Neurology",
       "theme": "BIOLOGY",
@@ -1445,6 +1679,32 @@
       "minWords": 554,
       "maxWords": 9487,
       "avgReadabilityScore": 73.37,
+      "status": "PASS"
+    },
+    {
+      "slug": "operating_systems_and_architecture",
+      "heading": "Operating Systems and Architecture",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/operating_systems_and_architecture.json.gz",
+      "sha256": "93cf306ee7de2357557166e8bec0314f8856d43fb497cf30ad37a77759c0d47f",
+      "compressedBytes": 555113,
+      "passageCount": 110,
+      "minWords": 560,
+      "maxWords": 9462,
+      "avgReadabilityScore": 76.64,
+      "status": "PASS"
+    },
+    {
+      "slug": "operations_research",
+      "heading": "Operations Research",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/operations_research.json.gz",
+      "sha256": "c45a6dec535db1c9064ff60c13207e8a98858512d9b287165163e666a2c72178",
+      "compressedBytes": 400207,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9558,
+      "avgReadabilityScore": 75.0,
       "status": "PASS"
     },
     {
@@ -1604,6 +1864,19 @@
       "status": "PASS"
     },
     {
+      "slug": "performing_arts",
+      "heading": "Performing Arts",
+      "theme": "LITERATURE",
+      "path": "extra_topics/performing_arts.json.gz",
+      "sha256": "030dba80247b214ac685a8e513b97b8c6f4496b9fab612d36872bd061ae410f3",
+      "compressedBytes": 461256,
+      "passageCount": 109,
+      "minWords": 558,
+      "maxWords": 7194,
+      "avgReadabilityScore": 70.95,
+      "status": "PASS"
+    },
+    {
       "slug": "pharmacology_and_medicines",
       "heading": "Pharmacology and Medicines",
       "theme": "BIOLOGY",
@@ -1760,6 +2033,19 @@
       "status": "PASS"
     },
     {
+      "slug": "propaganda",
+      "heading": "Propaganda",
+      "theme": "HISTORY",
+      "path": "extra_topics/propaganda.json.gz",
+      "sha256": "cb2bdd230a2bcad21f2091ed2a0af6fafb9e49da6dfab67bddddfff28c4a540d",
+      "compressedBytes": 682982,
+      "passageCount": 109,
+      "minWords": 550,
+      "maxWords": 9502,
+      "avgReadabilityScore": 70.7,
+      "status": "PASS"
+    },
+    {
       "slug": "psychiatry",
       "heading": "Psychiatry",
       "theme": "BIOLOGY",
@@ -1783,6 +2069,19 @@
       "minWords": 565,
       "maxWords": 7593,
       "avgReadabilityScore": 68.33,
+      "status": "PASS"
+    },
+    {
+      "slug": "public_policy_and_administration",
+      "heading": "Public Policy and Administration",
+      "theme": "HISTORY",
+      "path": "extra_topics/public_policy_and_administration.json.gz",
+      "sha256": "af9a83e8648c524daaf1490be9c4b5b7b02885be16e6112b6f69cb19b17d1eb9",
+      "compressedBytes": 591339,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9715,
+      "avgReadabilityScore": 71.93,
       "status": "PASS"
     },
     {
@@ -2043,6 +2342,19 @@
       "minWords": 550,
       "maxWords": 9489,
       "avgReadabilityScore": 71.39,
+      "status": "PASS"
+    },
+    {
+      "slug": "social_work",
+      "heading": "Social Work",
+      "theme": "HISTORY",
+      "path": "extra_topics/social_work.json.gz",
+      "sha256": "d31c07709f539a5cba1f6dd7068417b224e73425c55cbc4c3324f5a7a3a0a13c",
+      "compressedBytes": 661405,
+      "passageCount": 110,
+      "minWords": 555,
+      "maxWords": 9726,
+      "avgReadabilityScore": 70.77,
       "status": "PASS"
     },
     {
