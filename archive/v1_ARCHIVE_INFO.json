@@ -1,0 +1,15 @@
+{
+  "archivedAtUtc": "2027-01-01T06:10:13Z",
+  "sourceContentVersion": "2027.01.01.1",
+  "dictPacks": 26,
+  "levelBatches": 100,
+  "topicPacks": 50,
+  "newsPacks": 29,
+  "dailyPacks": 1,
+  "archivedPaths": [
+    "archive/v1_levels",
+    "archive/v1_topics",
+    "archive/v1_manifest.json"
+  ],
+  "note": "dict/, news/, daily/, and active manifest.json were left completely untouched."
+}

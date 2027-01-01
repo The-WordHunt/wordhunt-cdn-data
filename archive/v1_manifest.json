@@ -1,0 +1,1945 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2027.01.01.1",
+  "generatedAtUtc": "2027-01-01T03:57:27Z",
+  "newsUpdatedAtUtc": "2027-01-01T03:57:08Z",
+  "newsRetentionDays": 15,
+  "dictionaryPacks": [
+    {
+      "id": "dict_a",
+      "bucket": "a",
+      "path": "dict/dict_a.json.gz",
+      "sha256": "eca4d62274e3c21db9f417a03ea10635528ff74d2238a4a440b467d28046fcd9",
+      "compressedBytes": 2910076,
+      "entryCount": 37808
+    },
+    {
+      "id": "dict_b",
+      "bucket": "b",
+      "path": "dict/dict_b.json.gz",
+      "sha256": "3761c265c30f4fdff2502dfe38e4c1ca6208c9ec1268a4ccce7d761540a638ee",
+      "compressedBytes": 2716835,
+      "entryCount": 31447
+    },
+    {
+      "id": "dict_c",
+      "bucket": "c",
+      "path": "dict/dict_c.json.gz",
+      "sha256": "ff4dc6c8580dfc8ee346d1fd2356fe6b13ae6473ebcc7f00e2a3daa416f9295a",
+      "compressedBytes": 3430235,
+      "entryCount": 33331
+    },
+    {
+      "id": "dict_d",
+      "bucket": "d",
+      "path": "dict/dict_d.json.gz",
+      "sha256": "8194c7836932c2d0d86738d29cb859f21653b1416d04c229f566442e4b2e25f0",
+      "compressedBytes": 2300701,
+      "entryCount": 27099
+    },
+    {
+      "id": "dict_e",
+      "bucket": "e",
+      "path": "dict/dict_e.json.gz",
+      "sha256": "348c648287a9d4ee91751864e08d90f61aedea08b3c474fd372629747b73bcf6",
+      "compressedBytes": 1565754,
+      "entryCount": 19948
+    },
+    {
+      "id": "dict_f",
+      "bucket": "f",
+      "path": "dict/dict_f.json.gz",
+      "sha256": "2d6a7ef5a678a057a784faf54ba8df711939f6451bb14ee31c79af41e042c3e5",
+      "compressedBytes": 1630381,
+      "entryCount": 17038
+    },
+    {
+      "id": "dict_g",
+      "bucket": "g",
+      "path": "dict/dict_g.json.gz",
+      "sha256": "8e1e1e21eb1223b72dccc08dbaaa678631e18492731bc68d2e0061151f9e1fa5",
+      "compressedBytes": 1519840,
+      "entryCount": 18169
+    },
+    {
+      "id": "dict_h",
+      "bucket": "h",
+      "path": "dict/dict_h.json.gz",
+      "sha256": "d7b3306f60cd243f66b70adf80f0f8f5228fd9fb8ddee9b911397eb22f1e463a",
+      "compressedBytes": 1862870,
+      "entryCount": 24413
+    },
+    {
+      "id": "dict_i",
+      "bucket": "i",
+      "path": "dict/dict_i.json.gz",
+      "sha256": "260fb312d06c1aa2892bfdedddb0a70a76187225564bd35ce3b3d8592f7774ba",
+      "compressedBytes": 1368242,
+      "entryCount": 17610
+    },
+    {
+      "id": "dict_j",
+      "bucket": "j",
+      "path": "dict/dict_j.json.gz",
+      "sha256": "de028981eba1cf8de6b061aac36114f6febac313dca94c6c74c1f73c8213c917",
+      "compressedBytes": 451134,
+      "entryCount": 4795
+    },
+    {
+      "id": "dict_k",
+      "bucket": "k",
+      "path": "dict/dict_k.json.gz",
+      "sha256": "061d40a673266db8852f958f99e1bc878cba7385feeb30cef7e04c6a8865584a",
+      "compressedBytes": 758393,
+      "entryCount": 11165
+    },
+    {
+      "id": "dict_l",
+      "bucket": "l",
+      "path": "dict/dict_l.json.gz",
+      "sha256": "d0f92f45d213b0e38f1a70db7999ac2f4760d4799d3203abecd8e44279cd323e",
+      "compressedBytes": 1398247,
+      "entryCount": 16672
+    },
+    {
+      "id": "dict_m",
+      "bucket": "m",
+      "path": "dict/dict_m.json.gz",
+      "sha256": "d0c16223d52bce7afbff6a28f17c9fcfdc6e6b497cd2c65f0bf7ec65533dd178",
+      "compressedBytes": 2914040,
+      "entryCount": 39367
+    },
+    {
+      "id": "dict_n",
+      "bucket": "n",
+      "path": "dict/dict_n.json.gz",
+      "sha256": "7596afe783491b57e4375fc570d46026fd2e7a3b80f277c047602d6375515a59",
+      "compressedBytes": 1438742,
+      "entryCount": 24421
+    },
+    {
+      "id": "dict_o",
+      "bucket": "o",
+      "path": "dict/dict_o.json.gz",
+      "sha256": "750d47d56adf28ce066a85594ebfc8b5c92a769019dd71b544adde3fdeae1768",
+      "compressedBytes": 1193120,
+      "entryCount": 15230
+    },
+    {
+      "id": "dict_p",
+      "bucket": "p",
+      "path": "dict/dict_p.json.gz",
+      "sha256": "7726dbf33c53a1a25ef01eeded5bc6d453b301cbee8f3727261db83a277b32b1",
+      "compressedBytes": 3312120,
+      "entryCount": 36046
+    },
+    {
+      "id": "dict_q",
+      "bucket": "q",
+      "path": "dict/dict_q.json.gz",
+      "sha256": "72a71dfbce5905cb6a641cb4932e3332647c5075bbeb950fc74a300e6bf5c485",
+      "compressedBytes": 260414,
+      "entryCount": 2856
+    },
+    {
+      "id": "dict_r",
+      "bucket": "r",
+      "path": "dict/dict_r.json.gz",
+      "sha256": "e48320c9a31190c5e58f4a6060282cfce7a410a6a9e75b65bcdb022b4db3e2f0",
+      "compressedBytes": 1794293,
+      "entryCount": 22236
+    },
+    {
+      "id": "dict_s",
+      "bucket": "s",
+      "path": "dict/dict_s.json.gz",
+      "sha256": "fd94b86515197d4236c0624359fbe12545addd656e9a86a515fe50fdf0bed2c2",
+      "compressedBytes": 3721630,
+      "entryCount": 29072
+    },
+    {
+      "id": "dict_t",
+      "bucket": "t",
+      "path": "dict/dict_t.json.gz",
+      "sha256": "d72ac0b6e97968ef32b570a4b6c3a57134d44908e3b2c482a4274c93c081f376",
+      "compressedBytes": 2325852,
+      "entryCount": 28513
+    },
+    {
+      "id": "dict_u",
+      "bucket": "u",
+      "path": "dict/dict_u.json.gz",
+      "sha256": "548db2c9f3ecf9d3b0049cec1f9c2feed07a17923f6a4b021dfaf4e8943815db",
+      "compressedBytes": 1481987,
+      "entryCount": 23696
+    },
+    {
+      "id": "dict_v",
+      "bucket": "v",
+      "path": "dict/dict_v.json.gz",
+      "sha256": "52dee8050e311c04be1237d5424449be132b201efc1a9f5f554c14187a9faccb",
+      "compressedBytes": 660506,
+      "entryCount": 8329
+    },
+    {
+      "id": "dict_w",
+      "bucket": "w",
+      "path": "dict/dict_w.json.gz",
+      "sha256": "7c7b60b1ccc64d05b69ab532148d5daf44b271092924e20b86e98131b67ccbc5",
+      "compressedBytes": 1012335,
+      "entryCount": 10594
+    },
+    {
+      "id": "dict_x",
+      "bucket": "x",
+      "path": "dict/dict_x.json.gz",
+      "sha256": "1e5f4da65010cd82eba0a4dc2c3c4a1dc188341d66508219bb68d61559c6e558",
+      "compressedBytes": 102926,
+      "entryCount": 1390
+    },
+    {
+      "id": "dict_y",
+      "bucket": "y",
+      "path": "dict/dict_y.json.gz",
+      "sha256": "a0e1c6cb923160470430ff325e6fdfab3a0fc82799c455079dfaca97476f8a1b",
+      "compressedBytes": 235728,
+      "entryCount": 2553
+    },
+    {
+      "id": "dict_z",
+      "bucket": "z",
+      "path": "dict/dict_z.json.gz",
+      "sha256": "e519ab001bd15b7e54d36f4c0ab8823490cbf5bea58c11c2e18c607f74d32258",
+      "compressedBytes": 225779,
+      "entryCount": 3148
+    }
+  ],
+  "newsPacks": [
+    {
+      "id": "news_top_headlines",
+      "categoryId": "news_top_headlines",
+      "path": "news/news_top_headlines.json.gz",
+      "sha256": "de6064f2284877ae872ea9a4951ca2cdd906a5b19a78946ed2a26cd052f99558",
+      "compressedBytes": 31150,
+      "articleCount": 70,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_world_affairs",
+      "categoryId": "news_world_affairs",
+      "path": "news/news_world_affairs.json.gz",
+      "sha256": "4702bd50de65da7110d8c1b7297c926344be7bcaf4ae8959037e53ef2b2d5f41",
+      "compressedBytes": 31202,
+      "articleCount": 70,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_global_summits",
+      "categoryId": "news_global_summits",
+      "path": "news/news_global_summits.json.gz",
+      "sha256": "1881ed5eb2facfe6ab01cb2f3e60085e25b80858d34aa5fce328b1cc93076da0",
+      "compressedBytes": 31141,
+      "articleCount": 70,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_india_dispatches",
+      "categoryId": "news_india_dispatches",
+      "path": "news/news_india_dispatches.json.gz",
+      "sha256": "e8541ec81c08825463cd0396112ad1a7c7c32d7fcabc4291fb0e026cf683d974",
+      "compressedBytes": 9425,
+      "articleCount": 17,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_asia_pacific",
+      "categoryId": "news_asia_pacific",
+      "path": "news/news_asia_pacific.json.gz",
+      "sha256": "3f192a90ff33c7723a5fe4a8bd71dbd649689d3e117c8101b26388ed269f5e7d",
+      "compressedBytes": 9433,
+      "articleCount": 17,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_tech_ai",
+      "categoryId": "news_tech_ai",
+      "path": "news/news_tech_ai.json.gz",
+      "sha256": "a05e6dadb374ee71334fdbc3c6efd5278149f50ce6242435df51d322d8ee423d",
+      "compressedBytes": 44581,
+      "articleCount": 57,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_cyber_hardware",
+      "categoryId": "news_cyber_hardware",
+      "path": "news/news_cyber_hardware.json.gz",
+      "sha256": "594dff0e878978e63354dc371d50468dd2c6f8774ff53c27a20f7d588293e43a",
+      "compressedBytes": 44748,
+      "articleCount": 57,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_digital_culture",
+      "categoryId": "news_digital_culture",
+      "path": "news/news_digital_culture.json.gz",
+      "sha256": "3682cfabaa1c84ebe93b923c05c2b00d6c57995ea8f777ede46e83b54d8751e4",
+      "compressedBytes": 44717,
+      "articleCount": 57,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_space_missions",
+      "categoryId": "news_space_missions",
+      "path": "news/news_space_missions.json.gz",
+      "sha256": "ecc5d2b940b58a18b9405f052f1f0a1445a8074348f1a2b79fc69855f618bfeb",
+      "compressedBytes": 81617,
+      "articleCount": 68,
+      "latestPublishedDate": "2027-01-01"
+    },
+    {
+      "id": "news_science_discoveries",
+      "categoryId": "news_science_discoveries",
+      "path": "news/news_science_discoveries.json.gz",
+      "sha256": "ad851cc8c2d33cf964e74101035f0210c927888d2423c80c165519bce0000b95",
+      "compressedBytes": 81693,
+      "articleCount": 68,
+      "latestPublishedDate": "2027-01-01"
+    },
+    {
+      "id": "news_physics_materials",
+      "categoryId": "news_physics_materials",
+      "path": "news/news_physics_materials.json.gz",
+      "sha256": "51cfd0b650da33e296c8f40750bb61645f3f276e9ca1a8b0a38960b06d05da61",
+      "compressedBytes": 81227,
+      "articleCount": 68,
+      "latestPublishedDate": "2027-01-01"
+    },
+    {
+      "id": "news_business_economy",
+      "categoryId": "news_business_economy",
+      "path": "news/news_business_economy.json.gz",
+      "sha256": "e69d8947e07871320f7b009ee10ed3dc9242550c96e0f8c3caf99568d8b43cf3",
+      "compressedBytes": 36541,
+      "articleCount": 77,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_markets_finance",
+      "categoryId": "news_markets_finance",
+      "path": "news/news_markets_finance.json.gz",
+      "sha256": "6a07715dcd6a77a85b2157701be6717aa8a2945b69b8448f8370fcdc5646d7e0",
+      "compressedBytes": 6613,
+      "articleCount": 11,
+      "latestPublishedDate": "2026-12-30"
+    },
+    {
+      "id": "news_education_careers",
+      "categoryId": "news_education_careers",
+      "path": "news/news_education_careers.json.gz",
+      "sha256": "996a4c9b0550565ff2f0b21876b6ee5ae56fcd957cafe04f1a8c543d506b569c",
+      "compressedBytes": 3898,
+      "articleCount": 6,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_health_medicine",
+      "categoryId": "news_health_medicine",
+      "path": "news/news_health_medicine.json.gz",
+      "sha256": "a5ed1f47bef6baa6e3e984ebf1567e09edb13470278c00edd3b79a52d63cb25f",
+      "compressedBytes": 791,
+      "articleCount": 1,
+      "latestPublishedDate": "2026-12-30"
+    },
+    {
+      "id": "news_brain_wellness",
+      "categoryId": "news_brain_wellness",
+      "path": "news/news_brain_wellness.json.gz",
+      "sha256": "d42233e7e9fe1aee58ee7813dc2d33b34c03c6463016946436ff1b929aef01cb",
+      "compressedBytes": 792,
+      "articleCount": 1,
+      "latestPublishedDate": "2026-12-30"
+    },
+    {
+      "id": "news_climate_energy",
+      "categoryId": "news_climate_energy",
+      "path": "news/news_climate_energy.json.gz",
+      "sha256": "054673749faa938fd28b7109cc42e208492be73178ecac99f46fc894db47bdfb",
+      "compressedBytes": 6249,
+      "articleCount": 12,
+      "latestPublishedDate": "2026-12-30"
+    },
+    {
+      "id": "news_clean_energy",
+      "categoryId": "news_clean_energy",
+      "path": "news/news_clean_energy.json.gz",
+      "sha256": "8be30a7ed2ea34f990bc2de04586b1a75144bb2674143bbec5deee1528549a8a",
+      "compressedBytes": 96009,
+      "articleCount": 131,
+      "latestPublishedDate": "2027-01-01"
+    },
+    {
+      "id": "news_nature_wildlife",
+      "categoryId": "news_nature_wildlife",
+      "path": "news/news_nature_wildlife.json.gz",
+      "sha256": "b6523ce90d893ed125c72a96f23d57fa047a2fdd7649a5f2a8d862a1557adc31",
+      "compressedBytes": 106158,
+      "articleCount": 153,
+      "latestPublishedDate": "2027-01-01"
+    },
+    {
+      "id": "news_food_harvest",
+      "categoryId": "news_food_harvest",
+      "path": "news/news_food_harvest.json.gz",
+      "sha256": "e2bd337aad2c87233ac983bd3e9d5baa43e59ce2778ba85c9588d99c5500d8e0",
+      "compressedBytes": 106914,
+      "articleCount": 151,
+      "latestPublishedDate": "2027-01-01"
+    },
+    {
+      "id": "news_culture_arts",
+      "categoryId": "news_culture_arts",
+      "path": "news/news_culture_arts.json.gz",
+      "sha256": "2c8d9ece064ddb08d7ebe1af7cd26279fd81e1246e88a13a581586e8b4153e3e",
+      "compressedBytes": 30589,
+      "articleCount": 50,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_books_ideas",
+      "categoryId": "news_books_ideas",
+      "path": "news/news_books_ideas.json.gz",
+      "sha256": "14a1593c0e2724782d44f9ebf46926221557cbc796c914315135104cf59ea1df",
+      "compressedBytes": 19296,
+      "articleCount": 28,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_travel_cities",
+      "categoryId": "news_travel_cities",
+      "path": "news/news_travel_cities.json.gz",
+      "sha256": "c43855df241b2caec34d9c7e7194821b950cee48b572aa3851bdec8cf79a7486",
+      "compressedBytes": 7067,
+      "articleCount": 12,
+      "latestPublishedDate": "2026-12-30"
+    },
+    {
+      "id": "news_archaeology_finds",
+      "categoryId": "news_archaeology_finds",
+      "path": "news/news_archaeology_finds.json.gz",
+      "sha256": "4f0d6cf0c6b0980bd9c9ed7a76cecb32ba7bf391373c7c3a85f5625674704c9b",
+      "compressedBytes": 9181,
+      "articleCount": 18,
+      "latestPublishedDate": "2026-12-31"
+    },
+    {
+      "id": "news_law_policy",
+      "categoryId": "news_law_policy",
+      "path": "news/news_law_policy.json.gz",
+      "sha256": "5958afa33e54bf89673c3cd6fe4bae95582ee0d621eb1e4844844a04dec63b1e",
+      "compressedBytes": 6635,
+      "articleCount": 10,
+      "latestPublishedDate": "2026-12-29"
+    },
+    {
+      "id": "news_sports_world",
+      "categoryId": "news_sports_world",
+      "path": "news/news_sports_world.json.gz",
+      "sha256": "00d9479e6fa2372cb945cb7bcbd04fa89f006f6ae0c970abda28476311e56147",
+      "compressedBytes": 58534,
+      "articleCount": 122,
+      "latestPublishedDate": "2027-01-01"
+    },
+    {
+      "id": "news_gaming_esports",
+      "categoryId": "news_gaming_esports",
+      "path": "news/news_gaming_esports.json.gz",
+      "sha256": "d7d517f87d35aa95867489e0a3a504f0107639a262d1e51c403a544de01f4d6b",
+      "compressedBytes": 9177,
+      "articleCount": 15,
+      "latestPublishedDate": "2026-12-28"
+    },
+    {
+      "id": "daily_edition",
+      "categoryId": "daily_edition",
+      "path": "news/daily_edition.json.gz",
+      "sha256": "cdafafd7d2be7406bd6700c6d11c7db9699d56205de36c212371c9a4c58411c3",
+      "compressedBytes": 37039,
+      "articleCount": 45,
+      "latestPublishedDate": "2027-01-01"
+    },
+    {
+      "id": "daily_deep_read",
+      "categoryId": "daily_deep_read",
+      "path": "news/daily_deep_read.json.gz",
+      "sha256": "34245d0ccdb1ab3aa67fc4990115c1cfac45880aea2d14c005f820002970430e",
+      "compressedBytes": 208500,
+      "articleCount": 30,
+      "latestPublishedDate": "2027-01-01"
+    }
+  ],
+  "topicPacks": [
+    {
+      "id": "topic_surprise_mix",
+      "categoryId": "surprise_mix",
+      "path": "topics/topic_surprise_mix.json.gz",
+      "sha256": "3e14bd522d2393b1b228c6148aeae738c50e2059d3be0f57b962386b476c87ca",
+      "compressedBytes": 115557,
+      "articleCount": 20,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_astronomy_cosmos",
+      "categoryId": "astronomy_cosmos",
+      "path": "topics/topic_astronomy_cosmos.json.gz",
+      "sha256": "3f3888e999e2489bd5e00286b720b4f7786b49196a35dc966db59d16c198ab7b",
+      "compressedBytes": 104676,
+      "articleCount": 61,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_space_telescopes",
+      "categoryId": "space_telescopes",
+      "path": "topics/topic_space_telescopes.json.gz",
+      "sha256": "5162649bf80c53f0e3391d9c0b147997377bd002fe255df2cae0096ba446c8b5",
+      "compressedBytes": 73272,
+      "articleCount": 43,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_quantum_physics",
+      "categoryId": "quantum_physics",
+      "path": "topics/topic_quantum_physics.json.gz",
+      "sha256": "bb0c69916ae82d1b00a54759adabab67c82ca5ee7b375995d549988418452bbf",
+      "compressedBytes": 101153,
+      "articleCount": 45,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_aviation_flight",
+      "categoryId": "aviation_flight",
+      "path": "topics/topic_aviation_flight.json.gz",
+      "sha256": "3d550910b12b512b4c06537c6c770044c086042f07adaa6c7bfeaf7f901b8a78",
+      "compressedBytes": 61320,
+      "articleCount": 16,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_deep_oceans",
+      "categoryId": "deep_oceans",
+      "path": "topics/topic_deep_oceans.json.gz",
+      "sha256": "971b0d900462ff7ec2b103b756492e316caf6a719f1f091d7f0af75042565bc3",
+      "compressedBytes": 65564,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_polar_arctic",
+      "categoryId": "polar_arctic",
+      "path": "topics/topic_polar_arctic.json.gz",
+      "sha256": "4a3f594f7e9651506b29bed8640aaa482c4081bfd0f456f3644e4030e70dd84a",
+      "compressedBytes": 69152,
+      "articleCount": 16,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_biology_genetics",
+      "categoryId": "biology_genetics",
+      "path": "topics/topic_biology_genetics.json.gz",
+      "sha256": "182993de6e32bcf9b6d7d88286697b23a1a241b13e8e332816725501e9445a87",
+      "compressedBytes": 66950,
+      "articleCount": 38,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_dinosaurs_fossils",
+      "categoryId": "dinosaurs_fossils",
+      "path": "topics/topic_dinosaurs_fossils.json.gz",
+      "sha256": "72bc9e4097514e1e7f8f9afaa095d8e0403c80fad4db497e0268a176900047e7",
+      "compressedBytes": 81340,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_botany_forests",
+      "categoryId": "botany_forests",
+      "path": "topics/topic_botany_forests.json.gz",
+      "sha256": "b9862af2dcfc77b656c7213f7964e4c177b182a1a30f2e9725f7b70b3d6e0756",
+      "compressedBytes": 57655,
+      "articleCount": 17,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_horticulture_fungi",
+      "categoryId": "horticulture_fungi",
+      "path": "topics/topic_horticulture_fungi.json.gz",
+      "sha256": "4103f2a36ee2bbf806f81fc47dc5743d3a1eef17c957c01051a8fbf32faafe76",
+      "compressedBytes": 65226,
+      "articleCount": 17,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_wildlife_safari",
+      "categoryId": "wildlife_safari",
+      "path": "topics/topic_wildlife_safari.json.gz",
+      "sha256": "f27d186f63327e2971c55e1f878cb34d3f6bd76f4c20c3dbab09062619766cf7",
+      "compressedBytes": 77497,
+      "articleCount": 19,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_conservation_forests",
+      "categoryId": "conservation_forests",
+      "path": "topics/topic_conservation_forests.json.gz",
+      "sha256": "0b1c1ec0c4bb490bd01a1d0d2e1907d0ca3347f1363a2c1cf6952d799ace44d3",
+      "compressedBytes": 52447,
+      "articleCount": 19,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_volcanoes_earth",
+      "categoryId": "volcanoes_earth",
+      "path": "topics/topic_volcanoes_earth.json.gz",
+      "sha256": "82a9af252bfe728a92ad3a6793e12275e94937f8bce9cf3480b5a4de3067a239",
+      "compressedBytes": 39112,
+      "articleCount": 12,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_climate_weather",
+      "categoryId": "climate_weather",
+      "path": "topics/topic_climate_weather.json.gz",
+      "sha256": "e890dc87b6ef84e5968f0cb10bf9a8f39ce606ec48ed81b1ac646aa97eddaaa5",
+      "compressedBytes": 67553,
+      "articleCount": 19,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_ai_computing",
+      "categoryId": "ai_computing",
+      "path": "topics/topic_ai_computing.json.gz",
+      "sha256": "6dd54a78a346f6d8ecfe8c50f92b2a791ea44096c10d000b9d272377519d6a56",
+      "compressedBytes": 93610,
+      "articleCount": 46,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_mathematics_crypto",
+      "categoryId": "mathematics_crypto",
+      "path": "topics/topic_mathematics_crypto.json.gz",
+      "sha256": "bd5dab6d0c1a9c4226fabc45af1f076a3c4ff505290b3537a0a1fef65b443baa",
+      "compressedBytes": 56045,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_robotics_engineering",
+      "categoryId": "robotics_engineering",
+      "path": "topics/topic_robotics_engineering.json.gz",
+      "sha256": "5b1b9c9ba3addba48e0480ef6bb04ea28c6e53349597a90fc06dc118b2820e50",
+      "compressedBytes": 66600,
+      "articleCount": 38,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_cybersecurity_privacy",
+      "categoryId": "cybersecurity_privacy",
+      "path": "topics/topic_cybersecurity_privacy.json.gz",
+      "sha256": "f96d6dfea74cb343d482bab767dc34215cc07a7d7e2495a556fa5cb8c8b6afda",
+      "compressedBytes": 77531,
+      "articleCount": 19,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_renewable_energy",
+      "categoryId": "renewable_energy",
+      "path": "topics/topic_renewable_energy.json.gz",
+      "sha256": "26dd86a30b7e8a1d6dff796c0eb1bd262e3e310285b5fb1bff9a8b645408844f",
+      "compressedBytes": 87684,
+      "articleCount": 45,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_inventions_makers",
+      "categoryId": "inventions_makers",
+      "path": "topics/topic_inventions_makers.json.gz",
+      "sha256": "934b4702cf63e2207e5b687c5e4d4f7fd92254fde5447a9e69139acbf4868a3b",
+      "compressedBytes": 74028,
+      "articleCount": 18,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_architecture_cities",
+      "categoryId": "architecture_cities",
+      "path": "topics/topic_architecture_cities.json.gz",
+      "sha256": "a1124b1a6cb955318656b821468e1b292f702527cfb11b9f4ae5e69a6d9bd7aa",
+      "compressedBytes": 73447,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_medicine_anatomy",
+      "categoryId": "medicine_anatomy",
+      "path": "topics/topic_medicine_anatomy.json.gz",
+      "sha256": "4fa0f2d975369421a15a2d496ef9c73d848237143b4da093591e758238823d28",
+      "compressedBytes": 64508,
+      "articleCount": 44,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_neuroscience_brain",
+      "categoryId": "neuroscience_brain",
+      "path": "topics/topic_neuroscience_brain.json.gz",
+      "sha256": "b7c5c10a4a68e210de32ae4a6f59955d4dab0f98aee0bb132aac246ca94be8f3",
+      "compressedBytes": 95774,
+      "articleCount": 60,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_psychology_mind",
+      "categoryId": "psychology_mind",
+      "path": "topics/topic_psychology_mind.json.gz",
+      "sha256": "7cefdc756ab48eea92831272755ccfe662c2816a6cf6f8dddef05ba07b0fee4f",
+      "compressedBytes": 110704,
+      "articleCount": 24,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_behavioral_science",
+      "categoryId": "behavioral_science",
+      "path": "topics/topic_behavioral_science.json.gz",
+      "sha256": "7a0b5a6e8cd0214d3b12209d52a29a47c12990e9697114c7e33697664b22ef24",
+      "compressedBytes": 98349,
+      "articleCount": 48,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_nutrition_metabolism",
+      "categoryId": "nutrition_metabolism",
+      "path": "topics/topic_nutrition_metabolism.json.gz",
+      "sha256": "b34d99fb0edfd04e35ad8fa9bc3dc2df771b08c238b0db3cadf214eadd5b18b5",
+      "compressedBytes": 84977,
+      "articleCount": 53,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_ancient_history",
+      "categoryId": "ancient_history",
+      "path": "topics/topic_ancient_history.json.gz",
+      "sha256": "7e4aea41ccb5662331bdf83da58d99944f79938e17cd9357d912a2ec08f8e29f",
+      "compressedBytes": 96289,
+      "articleCount": 16,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_indian_asian_heritage",
+      "categoryId": "indian_asian_heritage",
+      "path": "topics/topic_indian_asian_heritage.json.gz",
+      "sha256": "a50127da7d07d869403a6c5b8612e8e95de0743c56fbdd294b8d813507e660fe",
+      "compressedBytes": 56233,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_archaeology_ruins",
+      "categoryId": "archaeology_ruins",
+      "path": "topics/topic_archaeology_ruins.json.gz",
+      "sha256": "3fa0f092e938ea48055995a86dd8c57b63e2b45395bc7a4c9fc7f1f3a2b2f92e",
+      "compressedBytes": 68698,
+      "articleCount": 18,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_maritime_pioneers",
+      "categoryId": "maritime_pioneers",
+      "path": "topics/topic_maritime_pioneers.json.gz",
+      "sha256": "63b69483ada51573507d70d3410fbdc21e03c99fc8557f82a5286471b27c043f",
+      "compressedBytes": 79207,
+      "articleCount": 20,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_world_geography",
+      "categoryId": "world_geography",
+      "path": "topics/topic_world_geography.json.gz",
+      "sha256": "ecb8dc6cbb382c466079e4bcfaa6ea82d8e728bd981f6449b9c33dd517bf6f83",
+      "compressedBytes": 42698,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_mythology_folklore",
+      "categoryId": "mythology_folklore",
+      "path": "topics/topic_mythology_folklore.json.gz",
+      "sha256": "a18b19345cb48c02aed1e41a5de2009cb4c44ca43d3e9ad3527a11f09f62510c",
+      "compressedBytes": 74454,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_world_mythology_epics",
+      "categoryId": "world_mythology_epics",
+      "path": "topics/topic_world_mythology_epics.json.gz",
+      "sha256": "e584c03819f42e2cb1d6dc8863428e9f80b4176516e803a5d5d61fd76e78f67b",
+      "compressedBytes": 66039,
+      "articleCount": 20,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_classic_literature",
+      "categoryId": "classic_literature",
+      "path": "topics/topic_classic_literature.json.gz",
+      "sha256": "301e63e5b609715cb3503a60bff8169a9340a8023b8f803e24e7d2557b04a73c",
+      "compressedBytes": 13702,
+      "articleCount": 3,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_mystery_detective",
+      "categoryId": "mystery_detective",
+      "path": "topics/topic_mystery_detective.json.gz",
+      "sha256": "4ca98d2ce0c22cc0e90c96558b113169fe9e4b1a627d839a00903f277751fc99",
+      "compressedBytes": 9435,
+      "articleCount": 1,
+      "latestPublishedDate": "2026-12-18"
+    },
+    {
+      "id": "topic_linguistics_writing",
+      "categoryId": "linguistics_writing",
+      "path": "topics/topic_linguistics_writing.json.gz",
+      "sha256": "7b960ca26837eaa68d31ca67325798be3227e3a1502d13b80aa40f89408d75b9",
+      "compressedBytes": 87437,
+      "articleCount": 20,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_journalism_print",
+      "categoryId": "journalism_print",
+      "path": "topics/topic_journalism_print.json.gz",
+      "sha256": "5777e06e7e6e95d734018dff528455e748fb79e53f1c4c991362075707b97db3",
+      "compressedBytes": 64173,
+      "articleCount": 15,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_art_cinema",
+      "categoryId": "art_cinema",
+      "path": "topics/topic_art_cinema.json.gz",
+      "sha256": "c0c3d52b28b6ab4e434ba9dc1ffde1ce9ce9aae7d33f2e1c5dfc35aa5cabe7a8",
+      "compressedBytes": 75979,
+      "articleCount": 19,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_cinema_stagecraft",
+      "categoryId": "cinema_stagecraft",
+      "path": "topics/topic_cinema_stagecraft.json.gz",
+      "sha256": "61f91397c4a44c89a3d7aaaed49a2698269bf1b17a822921212d92ba698e284e",
+      "compressedBytes": 52375,
+      "articleCount": 13,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_photography_design",
+      "categoryId": "photography_design",
+      "path": "topics/topic_photography_design.json.gz",
+      "sha256": "d897577250dc182a3312900537935c279708599a5f9e70d002b06c37eb5407cd",
+      "compressedBytes": 71191,
+      "articleCount": 18,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_music_rhythm",
+      "categoryId": "music_rhythm",
+      "path": "topics/topic_music_rhythm.json.gz",
+      "sha256": "7f5eebac455c089e3bb5ca64404917787ca79c627c01698534caa9399564165d",
+      "compressedBytes": 70904,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_philosophy_ethics",
+      "categoryId": "philosophy_ethics",
+      "path": "topics/topic_philosophy_ethics.json.gz",
+      "sha256": "51dc2d033fb7d0e3bb007117356157ffa767ed2c837da9f2167959886f0d72f0",
+      "compressedBytes": 72109,
+      "articleCount": 21,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_law_civics_diplomacy",
+      "categoryId": "law_civics_diplomacy",
+      "path": "topics/topic_law_civics_diplomacy.json.gz",
+      "sha256": "222089fc67cda897f5e7a518d8db1c66c66ecb825589ce5e863e0a42061223be",
+      "compressedBytes": 79760,
+      "articleCount": 12,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_economics_trade",
+      "categoryId": "economics_trade",
+      "path": "topics/topic_economics_trade.json.gz",
+      "sha256": "f6914514abacfa03ba130341f282b5f13cc9958870983f21f5dff78858af745d",
+      "compressedBytes": 99774,
+      "articleCount": 18,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_finance_monetary_history",
+      "categoryId": "finance_monetary_history",
+      "path": "topics/topic_finance_monetary_history.json.gz",
+      "sha256": "69bfc45931c944e0c81c695a424711d575a8b2adac215066134c8ab77cf4b1f8",
+      "compressedBytes": 63944,
+      "articleCount": 18,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_sociology_cities",
+      "categoryId": "sociology_cities",
+      "path": "topics/topic_sociology_cities.json.gz",
+      "sha256": "accfab556ef6ac67371b7bebce8c6532a579a13e063dd7ce5eca40df08c5daaa",
+      "compressedBytes": 41729,
+      "articleCount": 14,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_education_pedagogy",
+      "categoryId": "education_pedagogy",
+      "path": "topics/topic_education_pedagogy.json.gz",
+      "sha256": "dd0876b7f5be0df5b27ee115f0f9589900e605dc5b88f68ff9232b069d7503ac",
+      "compressedBytes": 82371,
+      "articleCount": 17,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_culinary_spices",
+      "categoryId": "culinary_spices",
+      "path": "topics/topic_culinary_spices.json.gz",
+      "sha256": "e7c8716a8f897b3c8b22fb492f901ac98a482ec84f8b6a787909e7dc7c2d6c26",
+      "compressedBytes": 70542,
+      "articleCount": 18,
+      "latestPublishedDate": "2026-12-27"
+    },
+    {
+      "id": "topic_sports_olympics",
+      "categoryId": "sports_olympics",
+      "path": "topics/topic_sports_olympics.json.gz",
+      "sha256": "fadea0e83d420f9f85b5d29565a06ad9985e459299753804052ca8ead6337b9a",
+      "compressedBytes": 88667,
+      "articleCount": 17,
+      "latestPublishedDate": "2026-12-27"
+    }
+  ],
+  "dailyPacks": [
+    {
+      "id": "daily_encyclopedia",
+      "categoryId": "daily_encyclopedia",
+      "path": "daily/daily_encyclopedia.json.gz",
+      "sha256": "f482281ae9b74016a1ce36b7ed846eb552805456f1aab2fe70dad4d6a49bb19d",
+      "compressedBytes": 247485,
+      "articleCount": 41,
+      "latestPublishedDate": "2027-01-03"
+    }
+  ],
+  "levelBatches": [
+    {
+      "id": "levels_0001_0100",
+      "batchIndex": 0,
+      "startLevel": 1,
+      "endLevel": 100,
+      "path": "levels/levels_0001_0100.json.gz",
+      "sha256": "7a5332b4345cd89414d46b25464112c8086ea997ac7763e1b0cc38fac4ad9040",
+      "compressedBytes": 247793,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_0101_0200",
+      "batchIndex": 1,
+      "startLevel": 101,
+      "endLevel": 200,
+      "path": "levels/levels_0101_0200.json.gz",
+      "sha256": "10f8c0919658b8f5bcdbe1426a684e2d8b854ac0f3365fe535384f864023b79b",
+      "compressedBytes": 285788,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_0201_0300",
+      "batchIndex": 2,
+      "startLevel": 201,
+      "endLevel": 300,
+      "path": "levels/levels_0201_0300.json.gz",
+      "sha256": "b952948e4b959130d380a0ead36bb3164b67a684993bbb9c481533d43baf127a",
+      "compressedBytes": 259133,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_0301_0400",
+      "batchIndex": 3,
+      "startLevel": 301,
+      "endLevel": 400,
+      "path": "levels/levels_0301_0400.json.gz",
+      "sha256": "31d90bbeefeaf757213245f954a048aeb328943544501ec2390016bf7a48d82d",
+      "compressedBytes": 250819,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_0401_0500",
+      "batchIndex": 4,
+      "startLevel": 401,
+      "endLevel": 500,
+      "path": "levels/levels_0401_0500.json.gz",
+      "sha256": "c69b0a38c3b3a4bf5ad9c3a17d4f9d1a63e699cb199da619008fa3a0c98840ce",
+      "compressedBytes": 283828,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_0501_0600",
+      "batchIndex": 5,
+      "startLevel": 501,
+      "endLevel": 600,
+      "path": "levels/levels_0501_0600.json.gz",
+      "sha256": "9ac2506e4c4ff1291933db9e0d1cff22c0e398ac0e365de6810b9043b2a2a5d5",
+      "compressedBytes": 280463,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_0601_0700",
+      "batchIndex": 6,
+      "startLevel": 601,
+      "endLevel": 700,
+      "path": "levels/levels_0601_0700.json.gz",
+      "sha256": "9a7ff8253e89f387d8ca6e3377aaaeba340f5b5f462eba3afad8e7e0bf357dad",
+      "compressedBytes": 279915,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_0701_0800",
+      "batchIndex": 7,
+      "startLevel": 701,
+      "endLevel": 800,
+      "path": "levels/levels_0701_0800.json.gz",
+      "sha256": "35a8b51bd90190d7c6ef1945c2f7a791b9d453700500c1c2b81467ed40803a18",
+      "compressedBytes": 269449,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_0801_0900",
+      "batchIndex": 8,
+      "startLevel": 801,
+      "endLevel": 900,
+      "path": "levels/levels_0801_0900.json.gz",
+      "sha256": "d4a92231a24b57f396eed9a02a992f0751467b25983ad279adbdac489cbc208f",
+      "compressedBytes": 284338,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_0901_1000",
+      "batchIndex": 9,
+      "startLevel": 901,
+      "endLevel": 1000,
+      "path": "levels/levels_0901_1000.json.gz",
+      "sha256": "5b603b737ca0fcea26e6f2dcbfd830cff73bc890c62d33f8f944020557c581fb",
+      "compressedBytes": 296494,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_1001_1100",
+      "batchIndex": 10,
+      "startLevel": 1001,
+      "endLevel": 1100,
+      "path": "levels/levels_1001_1100.json.gz",
+      "sha256": "967b4174184121701a6230583ac12577e6fa441eb91230b03cc8698bfa0979ff",
+      "compressedBytes": 283148,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_1101_1200",
+      "batchIndex": 11,
+      "startLevel": 1101,
+      "endLevel": 1200,
+      "path": "levels/levels_1101_1200.json.gz",
+      "sha256": "7f73148aff9f2de763608b465f5b080d42e99da85b24bb819679823a5dd92c18",
+      "compressedBytes": 288305,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_1201_1300",
+      "batchIndex": 12,
+      "startLevel": 1201,
+      "endLevel": 1300,
+      "path": "levels/levels_1201_1300.json.gz",
+      "sha256": "ee974cbe51672da7d53789240302931c3f482f66c2947729150e502000a85db1",
+      "compressedBytes": 297765,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_1301_1400",
+      "batchIndex": 13,
+      "startLevel": 1301,
+      "endLevel": 1400,
+      "path": "levels/levels_1301_1400.json.gz",
+      "sha256": "285d937cea8e4bee8111f35ef6590fe15330fbf618a101c8641f7c69e0cd9322",
+      "compressedBytes": 281995,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_1401_1500",
+      "batchIndex": 14,
+      "startLevel": 1401,
+      "endLevel": 1500,
+      "path": "levels/levels_1401_1500.json.gz",
+      "sha256": "e71ea17531f0de80f7bca9cdb4f72aef9a0007266bad64f77a5f2b6753c82ba5",
+      "compressedBytes": 297995,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_1501_1600",
+      "batchIndex": 15,
+      "startLevel": 1501,
+      "endLevel": 1600,
+      "path": "levels/levels_1501_1600.json.gz",
+      "sha256": "ed708de43ae647a3ba57d63f8eba0afad386114e0586911ef8dd817aa568ddbe",
+      "compressedBytes": 299388,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_1601_1700",
+      "batchIndex": 16,
+      "startLevel": 1601,
+      "endLevel": 1700,
+      "path": "levels/levels_1601_1700.json.gz",
+      "sha256": "3d78ffcda7bb379e7e16ad944004fb6c8cca697c48bb02d1e31d335f24961301",
+      "compressedBytes": 309929,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_1701_1800",
+      "batchIndex": 17,
+      "startLevel": 1701,
+      "endLevel": 1800,
+      "path": "levels/levels_1701_1800.json.gz",
+      "sha256": "3637fbbba79361d34aeb59bb128e7dfdc76c399285fc7d5ce5c4e3d23b9738bc",
+      "compressedBytes": 307606,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_1801_1900",
+      "batchIndex": 18,
+      "startLevel": 1801,
+      "endLevel": 1900,
+      "path": "levels/levels_1801_1900.json.gz",
+      "sha256": "e8af81b5a288e63b00929a91a610250d849e0899a286be8b38803a05f8d36f3a",
+      "compressedBytes": 281122,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_1901_2000",
+      "batchIndex": 19,
+      "startLevel": 1901,
+      "endLevel": 2000,
+      "path": "levels/levels_1901_2000.json.gz",
+      "sha256": "e5f3779f33f9cfcbd508b9914b9037a49b0de3c8f41bf25fcd4814452c4d2836",
+      "compressedBytes": 316916,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_2001_2100",
+      "batchIndex": 20,
+      "startLevel": 2001,
+      "endLevel": 2100,
+      "path": "levels/levels_2001_2100.json.gz",
+      "sha256": "0c011ff7edd5d386f3a78d85dc9fec2776de2d6b80f6c69b85bd8f2fb3ed56ed",
+      "compressedBytes": 320835,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_2101_2200",
+      "batchIndex": 21,
+      "startLevel": 2101,
+      "endLevel": 2200,
+      "path": "levels/levels_2101_2200.json.gz",
+      "sha256": "5bd414cd5d86f5166575f4a923327a234e50845bd4475641ac85645cd0c8dcff",
+      "compressedBytes": 329585,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_2201_2300",
+      "batchIndex": 22,
+      "startLevel": 2201,
+      "endLevel": 2300,
+      "path": "levels/levels_2201_2300.json.gz",
+      "sha256": "7976ad5765241440bfc975547b3fc885961b005890dd3ae9d9c9d064718f43a3",
+      "compressedBytes": 343559,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_2301_2400",
+      "batchIndex": 23,
+      "startLevel": 2301,
+      "endLevel": 2400,
+      "path": "levels/levels_2301_2400.json.gz",
+      "sha256": "af08a85bc962537d76e8d361a52472ec97bce0cc82bd9cda260b780e78c3db7b",
+      "compressedBytes": 351461,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_2401_2500",
+      "batchIndex": 24,
+      "startLevel": 2401,
+      "endLevel": 2500,
+      "path": "levels/levels_2401_2500.json.gz",
+      "sha256": "2815e43bb70ca309d85eba96ed1fa2bcef6a378b78fff17856038447d3b39ec8",
+      "compressedBytes": 345803,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_2501_2600",
+      "batchIndex": 25,
+      "startLevel": 2501,
+      "endLevel": 2600,
+      "path": "levels/levels_2501_2600.json.gz",
+      "sha256": "de7776df80fc26bf6240aa3abcfbbc96e55e72c68ad675c8e1d7808d8f51c0d4",
+      "compressedBytes": 371077,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_2601_2700",
+      "batchIndex": 26,
+      "startLevel": 2601,
+      "endLevel": 2700,
+      "path": "levels/levels_2601_2700.json.gz",
+      "sha256": "212017adf33a7034815e63601e947dff70c815b66432abb1bba1ab6f3fc2edb8",
+      "compressedBytes": 381613,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_2701_2800",
+      "batchIndex": 27,
+      "startLevel": 2701,
+      "endLevel": 2800,
+      "path": "levels/levels_2701_2800.json.gz",
+      "sha256": "8a85f784f9caa6501d4c37a7dd56021b46686d0efb6a59d01f7f647538eac724",
+      "compressedBytes": 388894,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_2801_2900",
+      "batchIndex": 28,
+      "startLevel": 2801,
+      "endLevel": 2900,
+      "path": "levels/levels_2801_2900.json.gz",
+      "sha256": "6544a8fa101192f0ba9a19c21b9c9064505df061aa0661786cbfe79b93a96d22",
+      "compressedBytes": 409079,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_2901_3000",
+      "batchIndex": 29,
+      "startLevel": 2901,
+      "endLevel": 3000,
+      "path": "levels/levels_2901_3000.json.gz",
+      "sha256": "5e7db71805f513a1540944c7976805532dcf4024b111ecb6496d8cdf00a090b7",
+      "compressedBytes": 415980,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_3001_3100",
+      "batchIndex": 30,
+      "startLevel": 3001,
+      "endLevel": 3100,
+      "path": "levels/levels_3001_3100.json.gz",
+      "sha256": "a7d9d33b3cfaacd31d8e6c42718ab5a604e11c1980c95ede81bcabb803fdbc80",
+      "compressedBytes": 420006,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_3101_3200",
+      "batchIndex": 31,
+      "startLevel": 3101,
+      "endLevel": 3200,
+      "path": "levels/levels_3101_3200.json.gz",
+      "sha256": "dc913f1bbc45e55d33172ca3cf96d71f4373fe694564c29f58da3caeb9edc79c",
+      "compressedBytes": 447861,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_3201_3300",
+      "batchIndex": 32,
+      "startLevel": 3201,
+      "endLevel": 3300,
+      "path": "levels/levels_3201_3300.json.gz",
+      "sha256": "a7fba5d9b5bfa30a810ad88424a80a0f5afde2263e1668a7651bde47ca360449",
+      "compressedBytes": 436007,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_3301_3400",
+      "batchIndex": 33,
+      "startLevel": 3301,
+      "endLevel": 3400,
+      "path": "levels/levels_3301_3400.json.gz",
+      "sha256": "dba0739a5ad21dc9c071f5b082952779bc9f7868b725bd74e4c5aab45aaf3115",
+      "compressedBytes": 482531,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_3401_3500",
+      "batchIndex": 34,
+      "startLevel": 3401,
+      "endLevel": 3500,
+      "path": "levels/levels_3401_3500.json.gz",
+      "sha256": "f772a7cb7e262223e3ebc7addfa1ac4e094475cfcd71be54c84d23854d9bc4ef",
+      "compressedBytes": 484225,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_3501_3600",
+      "batchIndex": 35,
+      "startLevel": 3501,
+      "endLevel": 3600,
+      "path": "levels/levels_3501_3600.json.gz",
+      "sha256": "1e0ccc0aeb5a03776d40692c8a2940b05f5bc7b6a91bfaf5fc1bbf32b578d8b7",
+      "compressedBytes": 478235,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_3601_3700",
+      "batchIndex": 36,
+      "startLevel": 3601,
+      "endLevel": 3700,
+      "path": "levels/levels_3601_3700.json.gz",
+      "sha256": "0f103d406236f8b6310c436d21d570ea5860b750dd64c55a133c2fe8c649fdf0",
+      "compressedBytes": 521034,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_3701_3800",
+      "batchIndex": 37,
+      "startLevel": 3701,
+      "endLevel": 3800,
+      "path": "levels/levels_3701_3800.json.gz",
+      "sha256": "824edae724e36acc4660328a4684312e655298a2ee58af007fe9d9e7d8984301",
+      "compressedBytes": 513565,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_3801_3900",
+      "batchIndex": 38,
+      "startLevel": 3801,
+      "endLevel": 3900,
+      "path": "levels/levels_3801_3900.json.gz",
+      "sha256": "9615d07518e5bb3f5ee06f3ab2e07db3556c6c68617f3b0e419a506b227be773",
+      "compressedBytes": 554885,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_3901_4000",
+      "batchIndex": 39,
+      "startLevel": 3901,
+      "endLevel": 4000,
+      "path": "levels/levels_3901_4000.json.gz",
+      "sha256": "86486bcef8717a02aafc9bb8c143fc0ae31354b86d5caf7218d0937823e08252",
+      "compressedBytes": 576247,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_4001_4100",
+      "batchIndex": 40,
+      "startLevel": 4001,
+      "endLevel": 4100,
+      "path": "levels/levels_4001_4100.json.gz",
+      "sha256": "805a44c6a004f72692d77201170ae9e9815621705813754118a13558d44cadae",
+      "compressedBytes": 616253,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_4101_4200",
+      "batchIndex": 41,
+      "startLevel": 4101,
+      "endLevel": 4200,
+      "path": "levels/levels_4101_4200.json.gz",
+      "sha256": "d23b349a7a7584f8b2d8d13af708e9ef7c8658b9e12e95ddada934ce16a9f2f7",
+      "compressedBytes": 651028,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_4201_4300",
+      "batchIndex": 42,
+      "startLevel": 4201,
+      "endLevel": 4300,
+      "path": "levels/levels_4201_4300.json.gz",
+      "sha256": "ce2382e1729f305c12431fb72b368f095132a98474699f80f14eb7970ecdb36d",
+      "compressedBytes": 696509,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_4301_4400",
+      "batchIndex": 43,
+      "startLevel": 4301,
+      "endLevel": 4400,
+      "path": "levels/levels_4301_4400.json.gz",
+      "sha256": "628a8adf8aebfb3f01e74696d406fbb4ecce09be578cf3d1317dd8b9107d5f33",
+      "compressedBytes": 720094,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_4401_4500",
+      "batchIndex": 44,
+      "startLevel": 4401,
+      "endLevel": 4500,
+      "path": "levels/levels_4401_4500.json.gz",
+      "sha256": "d8c557fa6b2a7cb6b96d100ca217f28db9be26dac09e72360cf7dd7d4af9a949",
+      "compressedBytes": 717856,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_4501_4600",
+      "batchIndex": 45,
+      "startLevel": 4501,
+      "endLevel": 4600,
+      "path": "levels/levels_4501_4600.json.gz",
+      "sha256": "dddfa2aa96f78732ce7f161e1f156432ac7b4bdea711eaaf7baf2a26e0e10a98",
+      "compressedBytes": 767626,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_4601_4700",
+      "batchIndex": 46,
+      "startLevel": 4601,
+      "endLevel": 4700,
+      "path": "levels/levels_4601_4700.json.gz",
+      "sha256": "e3c8d407bb70f1c17af5ca89026abc3ce8af110b8db8fbd0cbf3c1a36249e4fe",
+      "compressedBytes": 773193,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_4701_4800",
+      "batchIndex": 47,
+      "startLevel": 4701,
+      "endLevel": 4800,
+      "path": "levels/levels_4701_4800.json.gz",
+      "sha256": "5990b7370ff996ccb2707172e155564ba0faedc34860f335e1a6801acbbb3cf1",
+      "compressedBytes": 804735,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_4801_4900",
+      "batchIndex": 48,
+      "startLevel": 4801,
+      "endLevel": 4900,
+      "path": "levels/levels_4801_4900.json.gz",
+      "sha256": "9ad8363a963407860def0b5d47f4d5275ae991e184faf35da5928e5087ee1c7e",
+      "compressedBytes": 810756,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_4901_5000",
+      "batchIndex": 49,
+      "startLevel": 4901,
+      "endLevel": 5000,
+      "path": "levels/levels_4901_5000.json.gz",
+      "sha256": "54dcaf1687b661f4824749bc58431c6e0a6514e2469155934b459bf38e1fbfce",
+      "compressedBytes": 860705,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_5001_5100",
+      "batchIndex": 50,
+      "startLevel": 5001,
+      "endLevel": 5100,
+      "path": "levels/levels_5001_5100.json.gz",
+      "sha256": "a55e74c583b0fe644fdb6a18aff1fb69caacf8d3de8eaaef7b1d2dce52ea1f71",
+      "compressedBytes": 822638,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_5101_5200",
+      "batchIndex": 51,
+      "startLevel": 5101,
+      "endLevel": 5200,
+      "path": "levels/levels_5101_5200.json.gz",
+      "sha256": "c759922e85669e12453ae3bd301d32cec6136eb77d0fcac06b10bce58d25841d",
+      "compressedBytes": 923012,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_5201_5300",
+      "batchIndex": 52,
+      "startLevel": 5201,
+      "endLevel": 5300,
+      "path": "levels/levels_5201_5300.json.gz",
+      "sha256": "986f25ee25ad7744774d54d7320231987bac2284d38517ce348c83552eafba4e",
+      "compressedBytes": 802595,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_5301_5400",
+      "batchIndex": 53,
+      "startLevel": 5301,
+      "endLevel": 5400,
+      "path": "levels/levels_5301_5400.json.gz",
+      "sha256": "5fc9535891961e5bb86fdb1a152544d26080e11d936eefe4b8f503eb9553d807",
+      "compressedBytes": 983759,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_5401_5500",
+      "batchIndex": 54,
+      "startLevel": 5401,
+      "endLevel": 5500,
+      "path": "levels/levels_5401_5500.json.gz",
+      "sha256": "8333704acc65d721338c9897e8298ff344ea277b0ac524a4715431beeb958eac",
+      "compressedBytes": 967043,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_5501_5600",
+      "batchIndex": 55,
+      "startLevel": 5501,
+      "endLevel": 5600,
+      "path": "levels/levels_5501_5600.json.gz",
+      "sha256": "6f6f1a1c13a547ebb0c2564b4a4b77677b283a6cdcac7656b7f6a5e38dfbcefb",
+      "compressedBytes": 1032579,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_5601_5700",
+      "batchIndex": 56,
+      "startLevel": 5601,
+      "endLevel": 5700,
+      "path": "levels/levels_5601_5700.json.gz",
+      "sha256": "709861c291d1a2058c64ab4e4ef55fb5a646bd970c109dd6e4ae5ea7997104ce",
+      "compressedBytes": 1086185,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_5701_5800",
+      "batchIndex": 57,
+      "startLevel": 5701,
+      "endLevel": 5800,
+      "path": "levels/levels_5701_5800.json.gz",
+      "sha256": "0020e0fdc27201a15e9bd7d6ef9fda4323514efee1f056e649c51b87bd24c5ea",
+      "compressedBytes": 1127811,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_5801_5900",
+      "batchIndex": 58,
+      "startLevel": 5801,
+      "endLevel": 5900,
+      "path": "levels/levels_5801_5900.json.gz",
+      "sha256": "c9d3509e8fb309ff7648bfe28ebda953f0dda0515616f5b0ebd77d38541b2cf2",
+      "compressedBytes": 1124595,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_5901_6000",
+      "batchIndex": 59,
+      "startLevel": 5901,
+      "endLevel": 6000,
+      "path": "levels/levels_5901_6000.json.gz",
+      "sha256": "b8c5614f4b898bc051fa3ab970017955afa3438feab17d407c9169d67f73d33c",
+      "compressedBytes": 1179521,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_6001_6100",
+      "batchIndex": 60,
+      "startLevel": 6001,
+      "endLevel": 6100,
+      "path": "levels/levels_6001_6100.json.gz",
+      "sha256": "3567de66a272218b832afd5894c763a347ffe4dd07b35e5d6c810097bd275344",
+      "compressedBytes": 1249795,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_6101_6200",
+      "batchIndex": 61,
+      "startLevel": 6101,
+      "endLevel": 6200,
+      "path": "levels/levels_6101_6200.json.gz",
+      "sha256": "e1ae17f11bc541af5cd4c80867386b4dacf9817734dc44e6ba3eb78dae1dead3",
+      "compressedBytes": 1287863,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_6201_6300",
+      "batchIndex": 62,
+      "startLevel": 6201,
+      "endLevel": 6300,
+      "path": "levels/levels_6201_6300.json.gz",
+      "sha256": "88ad4c7cf360a41851c56c49de3ae16aab27a46a73350eeede38d907791a5877",
+      "compressedBytes": 1378333,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_6301_6400",
+      "batchIndex": 63,
+      "startLevel": 6301,
+      "endLevel": 6400,
+      "path": "levels/levels_6301_6400.json.gz",
+      "sha256": "9ec17ac714d6dddb1ce188323a43d9d9e579238f8fcef09a7ed5f0e0ed13e054",
+      "compressedBytes": 1502723,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_6401_6500",
+      "batchIndex": 64,
+      "startLevel": 6401,
+      "endLevel": 6500,
+      "path": "levels/levels_6401_6500.json.gz",
+      "sha256": "351e954e76917ff106f0f8453f2a7604af95b60331531576a24f1e72aef1d03f",
+      "compressedBytes": 1340838,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_6501_6600",
+      "batchIndex": 65,
+      "startLevel": 6501,
+      "endLevel": 6600,
+      "path": "levels/levels_6501_6600.json.gz",
+      "sha256": "cb8f7943c3df00742db7bf22fd3b674442a35382d7f020e8db39bd9dd89cafb2",
+      "compressedBytes": 1486448,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_6601_6700",
+      "batchIndex": 66,
+      "startLevel": 6601,
+      "endLevel": 6700,
+      "path": "levels/levels_6601_6700.json.gz",
+      "sha256": "7850d51fea4151c79709dbe20e11f24196c4c411b870135892c1300276265618",
+      "compressedBytes": 1566913,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_6701_6800",
+      "batchIndex": 67,
+      "startLevel": 6701,
+      "endLevel": 6800,
+      "path": "levels/levels_6701_6800.json.gz",
+      "sha256": "7e660083042471ca53241840afba715cac179a3f67d64b15ae1992b1a8951c5a",
+      "compressedBytes": 1601698,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_6801_6900",
+      "batchIndex": 68,
+      "startLevel": 6801,
+      "endLevel": 6900,
+      "path": "levels/levels_6801_6900.json.gz",
+      "sha256": "f7ffd7b573670dd98948d6e856d694c6cc3c3af347fdf53f489c66a9dc6ab070",
+      "compressedBytes": 1699158,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_6901_7000",
+      "batchIndex": 69,
+      "startLevel": 6901,
+      "endLevel": 7000,
+      "path": "levels/levels_6901_7000.json.gz",
+      "sha256": "2e5156e7b3be031b5cc39c9840893e0cbc44bdd966be8fe8cd8d0ee4820067fb",
+      "compressedBytes": 1698914,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7001_7100",
+      "batchIndex": 70,
+      "startLevel": 7001,
+      "endLevel": 7100,
+      "path": "levels/levels_7001_7100.json.gz",
+      "sha256": "7ede19c55d65f90a4bef32b7f9e0ceecba67c069b9217642e533aae8932192ac",
+      "compressedBytes": 1771076,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7101_7200",
+      "batchIndex": 71,
+      "startLevel": 7101,
+      "endLevel": 7200,
+      "path": "levels/levels_7101_7200.json.gz",
+      "sha256": "b27de1151bc24919e32a0d5e74c8cae9cfe1b0972d445ae42bd1b2c2e20bcf68",
+      "compressedBytes": 1759871,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7201_7300",
+      "batchIndex": 72,
+      "startLevel": 7201,
+      "endLevel": 7300,
+      "path": "levels/levels_7201_7300.json.gz",
+      "sha256": "addf8cc7d39cb3eeabd457d154011d75de8c472c5c638a6b68c82f325240999d",
+      "compressedBytes": 1804842,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7301_7400",
+      "batchIndex": 73,
+      "startLevel": 7301,
+      "endLevel": 7400,
+      "path": "levels/levels_7301_7400.json.gz",
+      "sha256": "baf0c325f59d31bf8e6cac35270c46caae8c9a7f6d8e0d13299d7d947c7de361",
+      "compressedBytes": 1894599,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7401_7500",
+      "batchIndex": 74,
+      "startLevel": 7401,
+      "endLevel": 7500,
+      "path": "levels/levels_7401_7500.json.gz",
+      "sha256": "01cfd41b6ace0b49918d68c83540997c94b9dee37462b22f94549925ca2f17d4",
+      "compressedBytes": 1919937,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7501_7600",
+      "batchIndex": 75,
+      "startLevel": 7501,
+      "endLevel": 7600,
+      "path": "levels/levels_7501_7600.json.gz",
+      "sha256": "927bce16206df45a9a0d929e9c35a8e453ca6ad8bfb545a30c4eacffc2da3386",
+      "compressedBytes": 2087535,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7601_7700",
+      "batchIndex": 76,
+      "startLevel": 7601,
+      "endLevel": 7700,
+      "path": "levels/levels_7601_7700.json.gz",
+      "sha256": "567dc0c99c54dbea272471a46d1da7c34f27db69aa200aa16e8398efa44d3bf8",
+      "compressedBytes": 2110677,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7701_7800",
+      "batchIndex": 77,
+      "startLevel": 7701,
+      "endLevel": 7800,
+      "path": "levels/levels_7701_7800.json.gz",
+      "sha256": "bcd34604b4cc46aa47752b08ed20e14df0d6494529b8e8be5dc7b3aba1583332",
+      "compressedBytes": 2219707,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7801_7900",
+      "batchIndex": 78,
+      "startLevel": 7801,
+      "endLevel": 7900,
+      "path": "levels/levels_7801_7900.json.gz",
+      "sha256": "19ecb79ca89847054ce49489d8c06afb7ad04dc42eff336c127a441c1c93ddf0",
+      "compressedBytes": 2218411,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_7901_8000",
+      "batchIndex": 79,
+      "startLevel": 7901,
+      "endLevel": 8000,
+      "path": "levels/levels_7901_8000.json.gz",
+      "sha256": "7f964959de3f2bd01ba8c91c0f92b64322b71f56877a66732ca41fc0e41741c0",
+      "compressedBytes": 2289501,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8001_8100",
+      "batchIndex": 80,
+      "startLevel": 8001,
+      "endLevel": 8100,
+      "path": "levels/levels_8001_8100.json.gz",
+      "sha256": "1f94c6331339fc0a60be2c1ab9f320b9a43d4908a9463ec2bcfe001ab1359a02",
+      "compressedBytes": 2396605,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8101_8200",
+      "batchIndex": 81,
+      "startLevel": 8101,
+      "endLevel": 8200,
+      "path": "levels/levels_8101_8200.json.gz",
+      "sha256": "e1937ff39def6f8612829a6c1d1d91bc95e4ee015b4a6d1bf9ea44881a67794c",
+      "compressedBytes": 2411680,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8201_8300",
+      "batchIndex": 82,
+      "startLevel": 8201,
+      "endLevel": 8300,
+      "path": "levels/levels_8201_8300.json.gz",
+      "sha256": "2559c3047d554a7eb8cde0ac7f18197cd8ee4c16a53f1584cd1a52e54707d664",
+      "compressedBytes": 2512962,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8301_8400",
+      "batchIndex": 83,
+      "startLevel": 8301,
+      "endLevel": 8400,
+      "path": "levels/levels_8301_8400.json.gz",
+      "sha256": "cec130b2367c2e3121cb92a5bf6a4913f816ecfa2c166aefa163af377bd0d5da",
+      "compressedBytes": 2584682,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8401_8500",
+      "batchIndex": 84,
+      "startLevel": 8401,
+      "endLevel": 8500,
+      "path": "levels/levels_8401_8500.json.gz",
+      "sha256": "e3cc1e66786db755cf55ace105cf3ff5669dae32843f5a6408a4eed0bedb095d",
+      "compressedBytes": 2754419,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8501_8600",
+      "batchIndex": 85,
+      "startLevel": 8501,
+      "endLevel": 8600,
+      "path": "levels/levels_8501_8600.json.gz",
+      "sha256": "ba8e15ddc2775388b093b18e50bc93106be7e2fdfaf3c42ff0123f9c073f91c6",
+      "compressedBytes": 2742598,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8601_8700",
+      "batchIndex": 86,
+      "startLevel": 8601,
+      "endLevel": 8700,
+      "path": "levels/levels_8601_8700.json.gz",
+      "sha256": "2d8024674a2744b6fa1be1b8ed490844effa254b5da47593628de81ac9d67d1f",
+      "compressedBytes": 2834740,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8701_8800",
+      "batchIndex": 87,
+      "startLevel": 8701,
+      "endLevel": 8800,
+      "path": "levels/levels_8701_8800.json.gz",
+      "sha256": "1272e4bd153795052623670bc157afea9716b6bd260e2aa9d859b7d97f8ecb68",
+      "compressedBytes": 2882809,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8801_8900",
+      "batchIndex": 88,
+      "startLevel": 8801,
+      "endLevel": 8900,
+      "path": "levels/levels_8801_8900.json.gz",
+      "sha256": "430cca649a8723e3ec7613ff4838c25d94d7478236a27c75d752ee5cde93cf0e",
+      "compressedBytes": 3092428,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_8901_9000",
+      "batchIndex": 89,
+      "startLevel": 8901,
+      "endLevel": 9000,
+      "path": "levels/levels_8901_9000.json.gz",
+      "sha256": "8020ccf251655053e5fe00f1f84b9bd19a400e114a249d95b705d8cfb9fe33df",
+      "compressedBytes": 3179782,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_9001_9100",
+      "batchIndex": 90,
+      "startLevel": 9001,
+      "endLevel": 9100,
+      "path": "levels/levels_9001_9100.json.gz",
+      "sha256": "45bbc26ddcbe77115bb8a86839f6ce5a38f8eaed46c9dfe01b821df58efb844c",
+      "compressedBytes": 3243798,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_9101_9200",
+      "batchIndex": 91,
+      "startLevel": 9101,
+      "endLevel": 9200,
+      "path": "levels/levels_9101_9200.json.gz",
+      "sha256": "e4797e35d43e13147ff38cf2de88a3cf7e1e238d891a2e2e7b8225c03d446f4c",
+      "compressedBytes": 3279079,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_9201_9300",
+      "batchIndex": 92,
+      "startLevel": 9201,
+      "endLevel": 9300,
+      "path": "levels/levels_9201_9300.json.gz",
+      "sha256": "6a58576fb28ac3f85c45dd573665d1509523549d77f241d050347e00bd322d4f",
+      "compressedBytes": 3495856,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_9301_9400",
+      "batchIndex": 93,
+      "startLevel": 9301,
+      "endLevel": 9400,
+      "path": "levels/levels_9301_9400.json.gz",
+      "sha256": "8e3519c4da5518079118dea2203d634ceffa78457901b120065864f258c40124",
+      "compressedBytes": 3601353,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_9401_9500",
+      "batchIndex": 94,
+      "startLevel": 9401,
+      "endLevel": 9500,
+      "path": "levels/levels_9401_9500.json.gz",
+      "sha256": "cc4822ec2f16f2e6ffe693ceb2b7c916be9ce777c8106eb9888d8f74fe1c76e5",
+      "compressedBytes": 3664219,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_9501_9600",
+      "batchIndex": 95,
+      "startLevel": 9501,
+      "endLevel": 9600,
+      "path": "levels/levels_9501_9600.json.gz",
+      "sha256": "b2735a0f79a177831a393e5a6c1a357fc797ee4bbb71553a72a3295d623b1042",
+      "compressedBytes": 3766173,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_9601_9700",
+      "batchIndex": 96,
+      "startLevel": 9601,
+      "endLevel": 9700,
+      "path": "levels/levels_9601_9700.json.gz",
+      "sha256": "0a09e266f98f3f97b719b000866555b40c5795bebc6384c2a149352341133c5b",
+      "compressedBytes": 3948396,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_9701_9800",
+      "batchIndex": 97,
+      "startLevel": 9701,
+      "endLevel": 9800,
+      "path": "levels/levels_9701_9800.json.gz",
+      "sha256": "92549d291081fece73215d73bbaa0c5c7a3601e7c0a06fae1a52b7c146ee1132",
+      "compressedBytes": 3998490,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_9801_9900",
+      "batchIndex": 98,
+      "startLevel": 9801,
+      "endLevel": 9900,
+      "path": "levels/levels_9801_9900.json.gz",
+      "sha256": "610fa83ddc3edc60085917f1b6515cd74edd9d1ddf96e17609c451f46734cc97",
+      "compressedBytes": 4202636,
+      "levelCount": 100
+    },
+    {
+      "id": "levels_9901_10000",
+      "batchIndex": 99,
+      "startLevel": 9901,
+      "endLevel": 10000,
+      "path": "levels/levels_9901_10000.json.gz",
+      "sha256": "a390092c0e989e7b782be6f381f2999543527be047cde15d6726bb8074a8b512",
+      "compressedBytes": 4043720,
+      "levelCount": 100
+    }
+  ]
+}
