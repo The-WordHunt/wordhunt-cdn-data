@@ -1,9 +1,74 @@
 {
   "schemaVersion": 2,
-  "contentVersion": "2027.01.01.1234",
-  "topicCount": 134,
-  "totalPassages": 14268,
+  "contentVersion": "2027.01.01.1456",
+  "topicCount": 201,
+  "totalPassages": 20698,
   "topics": [
+    {
+      "slug": "acoustics_and_sound",
+      "heading": "Acoustics and Sound",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/acoustics_and_sound.json.gz",
+      "sha256": "701c2ba1d1b55e7ef6a380dc341e819833bd5ef35a8a05d6664299ac2bfd133b",
+      "compressedBytes": 384737,
+      "passageCount": 109,
+      "minWords": 555,
+      "maxWords": 8157,
+      "avgReadabilityScore": 73.44,
+      "status": "PASS"
+    },
+    {
+      "slug": "aerodynamics",
+      "heading": "Aerodynamics",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/aerodynamics.json.gz",
+      "sha256": "cad6a859c3dab35b1a0aa11a81ead10885695b38b7efe8a7538b0b24ba276c07",
+      "compressedBytes": 408280,
+      "passageCount": 110,
+      "minWords": 559,
+      "maxWords": 9648,
+      "avgReadabilityScore": 75.17,
+      "status": "PASS"
+    },
+    {
+      "slug": "alchemy",
+      "heading": "Alchemy",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/alchemy.json.gz",
+      "sha256": "8a5c8d3cc5e20fd41ad22c9e38ca9883401a83200ce13f7e22c71c25d89e1abf",
+      "compressedBytes": 505124,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 9565,
+      "avgReadabilityScore": 71.59,
+      "status": "PASS"
+    },
+    {
+      "slug": "algebra",
+      "heading": "Algebra",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/algebra.json.gz",
+      "sha256": "ca1ac8cc66f71bab089b37642d4f1da0c527ce0edd2042f303b601acef2ad0bc",
+      "compressedBytes": 264879,
+      "passageCount": 109,
+      "minWords": 550,
+      "maxWords": 6413,
+      "avgReadabilityScore": 74.09,
+      "status": "PASS"
+    },
+    {
+      "slug": "analytical_chemistry",
+      "heading": "Analytical Chemistry",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/analytical_chemistry.json.gz",
+      "sha256": "4006eb63911011156b16b349f99f631232d48383f43d66f13908cbcaa7ab6c29",
+      "compressedBytes": 177050,
+      "passageCount": 47,
+      "minWords": 579,
+      "maxWords": 9455,
+      "avgReadabilityScore": 71.62,
+      "status": "PASS"
+    },
     {
       "slug": "animal_husbandry",
       "heading": "Animal Husbandry",
@@ -18,6 +83,45 @@
       "status": "PASS"
     },
     {
+      "slug": "arithmetic_and_number_systems",
+      "heading": "Arithmetic and Number Systems",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/arithmetic_and_number_systems.json.gz",
+      "sha256": "d364ef61a4d06b7ee4557697529fb98310748978f60a00b5e7e81465903b17ce",
+      "compressedBytes": 344415,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 9256,
+      "avgReadabilityScore": 77.64,
+      "status": "PASS"
+    },
+    {
+      "slug": "astrology",
+      "heading": "Astrology",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/astrology.json.gz",
+      "sha256": "f364077e2ce26183e1dae9590d2a55b9f79b7687a6b27f54d7557fc22e20937d",
+      "compressedBytes": 466221,
+      "passageCount": 110,
+      "minWords": 558,
+      "maxWords": 8722,
+      "avgReadabilityScore": 71.53,
+      "status": "PASS"
+    },
+    {
+      "slug": "atmospheric_science",
+      "heading": "Atmospheric Science",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/atmospheric_science.json.gz",
+      "sha256": "1d33b48f29006d079daa76e33e56d4a954c6014c865b8e36e4193b9682e4424b",
+      "compressedBytes": 207779,
+      "passageCount": 47,
+      "minWords": 578,
+      "maxWords": 8709,
+      "avgReadabilityScore": 70.52,
+      "status": "PASS"
+    },
+    {
       "slug": "aviation",
       "heading": "Aviation",
       "theme": "TECHNOLOGY",
@@ -28,6 +132,32 @@
       "minWords": 551,
       "maxWords": 9423,
       "avgReadabilityScore": 73.77,
+      "status": "PASS"
+    },
+    {
+      "slug": "biochemistry",
+      "heading": "Biochemistry",
+      "theme": "BIOLOGY",
+      "path": "extra_topics/biochemistry.json.gz",
+      "sha256": "f4233b07ad3c1020caa058e9bdc01963eeb2569bd2548c10634120e29f7d15ca",
+      "compressedBytes": 442241,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 6624,
+      "avgReadabilityScore": 69.44,
+      "status": "PASS"
+    },
+    {
+      "slug": "biogeography",
+      "heading": "Biogeography",
+      "theme": "WORLD",
+      "path": "extra_topics/biogeography.json.gz",
+      "sha256": "9b5799125db86a7d2b3785c1681691b59f5e3602e3da07d4e7fe7cb479c9c564",
+      "compressedBytes": 456978,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 9671,
+      "avgReadabilityScore": 71.82,
       "status": "PASS"
     },
     {
@@ -67,6 +197,19 @@
       "minWords": 550,
       "maxWords": 8987,
       "avgReadabilityScore": 78.15,
+      "status": "PASS"
+    },
+    {
+      "slug": "botany",
+      "heading": "Botany",
+      "theme": "BIOLOGY",
+      "path": "extra_topics/botany.json.gz",
+      "sha256": "bc79859f1d24317879dfc77e12e51eaa947e72d2b797d12a8017e4fa499133b4",
+      "compressedBytes": 402137,
+      "passageCount": 110,
+      "minWords": 551,
+      "maxWords": 8293,
+      "avgReadabilityScore": 74.05,
       "status": "PASS"
     },
     {
@@ -174,6 +317,32 @@
       "status": "PASS"
     },
     {
+      "slug": "chronology",
+      "heading": "Chronology",
+      "theme": "HISTORY",
+      "path": "extra_topics/chronology.json.gz",
+      "sha256": "538ba2e94d50510ab2513edfaae18a00230d928c7710fe19ca278dfde1570cf5",
+      "compressedBytes": 553569,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 9459,
+      "avgReadabilityScore": 72.07,
+      "status": "PASS"
+    },
+    {
+      "slug": "classical_mechanics",
+      "heading": "Classical Mechanics",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/classical_mechanics.json.gz",
+      "sha256": "a88e9ad8f744cc6b29f69ad5319a599bddad2f4c4b84b85de2f64598ca7aa7d9",
+      "compressedBytes": 159590,
+      "passageCount": 46,
+      "minWords": 593,
+      "maxWords": 5214,
+      "avgReadabilityScore": 71.43,
+      "status": "PASS"
+    },
+    {
       "slug": "climate",
       "heading": "Climate",
       "theme": "WORLD",
@@ -184,6 +353,32 @@
       "minWords": 557,
       "maxWords": 9291,
       "avgReadabilityScore": 74.27,
+      "status": "PASS"
+    },
+    {
+      "slug": "climatology",
+      "heading": "Climatology",
+      "theme": "WORLD",
+      "path": "extra_topics/climatology.json.gz",
+      "sha256": "32312d9d9c967b8b36a74653c6b1b5729d15ed4718ada609e3ce0d6e11a326dc",
+      "compressedBytes": 151742,
+      "passageCount": 39,
+      "minWords": 551,
+      "maxWords": 6937,
+      "avgReadabilityScore": 71.7,
+      "status": "PASS"
+    },
+    {
+      "slug": "coastal_geography_and_estuaries",
+      "heading": "Coastal Geography and Estuaries",
+      "theme": "WORLD",
+      "path": "extra_topics/coastal_geography_and_estuaries.json.gz",
+      "sha256": "6fb66154b5088db9f53125af5f0c4f732aa1e0aa68a5ec3b60f7d3905da4c88c",
+      "compressedBytes": 499599,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9620,
+      "avgReadabilityScore": 75.26,
       "status": "PASS"
     },
     {
@@ -226,6 +421,32 @@
       "status": "PASS"
     },
     {
+      "slug": "cryptography",
+      "heading": "Cryptography",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/cryptography.json.gz",
+      "sha256": "49792d91462da1e6716f011393f51fcd6d2028cf9115b70f7a555cb9e51f3ef2",
+      "compressedBytes": 448881,
+      "passageCount": 110,
+      "minWords": 558,
+      "maxWords": 9477,
+      "avgReadabilityScore": 75.45,
+      "status": "PASS"
+    },
+    {
+      "slug": "crystallography",
+      "heading": "Crystallography",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/crystallography.json.gz",
+      "sha256": "c33d5fc5f7606f015d4bd40c15a6d6f5c91574b9fed5d512aad365a0f2091ea3",
+      "compressedBytes": 479681,
+      "passageCount": 110,
+      "minWords": 557,
+      "maxWords": 9592,
+      "avgReadabilityScore": 71.7,
+      "status": "PASS"
+    },
+    {
       "slug": "culinary_arts_and_cuisines",
       "heading": "Culinary Arts and Cuisines",
       "theme": "WORLD",
@@ -236,6 +457,19 @@
       "minWords": 550,
       "maxWords": 8202,
       "avgReadabilityScore": 75.25,
+      "status": "PASS"
+    },
+    {
+      "slug": "cybernetics",
+      "heading": "Cybernetics",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/cybernetics.json.gz",
+      "sha256": "345ad70175d779a118b2a0bc50c89127830a2e54fbe1228dc51845af0a41d19e",
+      "compressedBytes": 418163,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9547,
+      "avgReadabilityScore": 71.64,
       "status": "PASS"
     },
     {
@@ -265,6 +499,19 @@
       "status": "PASS"
     },
     {
+      "slug": "differential_equations",
+      "heading": "Differential Equations",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/differential_equations.json.gz",
+      "sha256": "6366a3f4db9e0b3e8411eb46704eb57afe2d7a9f697acd7bbb8948660688e426",
+      "compressedBytes": 207016,
+      "passageCount": 47,
+      "minWords": 572,
+      "maxWords": 6606,
+      "avgReadabilityScore": 70.86,
+      "status": "PASS"
+    },
+    {
       "slug": "dinosaurs",
       "heading": "Dinosaurs",
       "theme": "BIOLOGY",
@@ -288,6 +535,19 @@
       "minWords": 558,
       "maxWords": 8266,
       "avgReadabilityScore": 70.96,
+      "status": "PASS"
+    },
+    {
+      "slug": "discrete_mathematics",
+      "heading": "Discrete Mathematics",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/discrete_mathematics.json.gz",
+      "sha256": "f2b17571f03e64ef0fb28e7388a51bd04b70094d2ae52cfeac592217646ea875",
+      "compressedBytes": 206843,
+      "passageCount": 47,
+      "minWords": 606,
+      "maxWords": 9404,
+      "avgReadabilityScore": 69.04,
       "status": "PASS"
     },
     {
@@ -343,6 +603,19 @@
       "status": "PASS"
     },
     {
+      "slug": "electromagnetism",
+      "heading": "Electromagnetism",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/electromagnetism.json.gz",
+      "sha256": "1a5424ca53819d51470745eaad041ea9115cd231ea6709b3d31add772032adbe",
+      "compressedBytes": 370368,
+      "passageCount": 110,
+      "minWords": 561,
+      "maxWords": 9513,
+      "avgReadabilityScore": 73.21,
+      "status": "PASS"
+    },
+    {
       "slug": "empires",
       "heading": "Empires",
       "theme": "HISTORY",
@@ -395,6 +668,19 @@
       "status": "PASS"
     },
     {
+      "slug": "entomology",
+      "heading": "Entomology",
+      "theme": "BIOLOGY",
+      "path": "extra_topics/entomology.json.gz",
+      "sha256": "4eb3fde3f4cd8d5a6b374b03f394eadf472c691e1e515cc10f594279ec3e546f",
+      "compressedBytes": 213315,
+      "passageCount": 68,
+      "minWords": 554,
+      "maxWords": 9477,
+      "avgReadabilityScore": 73.35,
+      "status": "PASS"
+    },
+    {
       "slug": "environmental_engineering",
       "heading": "Environmental Engineering",
       "theme": "TECHNOLOGY",
@@ -408,6 +694,19 @@
       "status": "PASS"
     },
     {
+      "slug": "environmental_science",
+      "heading": "Environmental Science",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/environmental_science.json.gz",
+      "sha256": "dd1dffec85499d2143a21f7a2a94171cbdac925f162efbc49702be51bfe3ab3b",
+      "compressedBytes": 208156,
+      "passageCount": 47,
+      "minWords": 557,
+      "maxWords": 9884,
+      "avgReadabilityScore": 71.16,
+      "status": "PASS"
+    },
+    {
       "slug": "epidemiology",
       "heading": "Epidemiology",
       "theme": "BIOLOGY",
@@ -418,6 +717,58 @@
       "minWords": 550,
       "maxWords": 5084,
       "avgReadabilityScore": 72.87,
+      "status": "PASS"
+    },
+    {
+      "slug": "epigenetics",
+      "heading": "Epigenetics",
+      "theme": "BIOLOGY",
+      "path": "extra_topics/epigenetics.json.gz",
+      "sha256": "2b290777a583a9057fe0a6cd299763098c2fc6efd89d740e3c264fce7ee20e1a",
+      "compressedBytes": 529367,
+      "passageCount": 110,
+      "minWords": 585,
+      "maxWords": 9408,
+      "avgReadabilityScore": 67.71,
+      "status": "PASS"
+    },
+    {
+      "slug": "epistemology",
+      "heading": "Epistemology",
+      "theme": "LITERATURE",
+      "path": "extra_topics/epistemology.json.gz",
+      "sha256": "92cfd835c74df5f0b106bd8700e885a07941562b2e0a853fd899f31da66c5db5",
+      "compressedBytes": 459596,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 9418,
+      "avgReadabilityScore": 71.83,
+      "status": "PASS"
+    },
+    {
+      "slug": "ethnography",
+      "heading": "Ethnography",
+      "theme": "HISTORY",
+      "path": "extra_topics/ethnography.json.gz",
+      "sha256": "c180960815729c19ce61ee227d1f68c73364f162db3799f5c314ee4fe5db7d48",
+      "compressedBytes": 506199,
+      "passageCount": 110,
+      "minWords": 572,
+      "maxWords": 9765,
+      "avgReadabilityScore": 71.64,
+      "status": "PASS"
+    },
+    {
+      "slug": "existentialism",
+      "heading": "Existentialism",
+      "theme": "LITERATURE",
+      "path": "extra_topics/existentialism.json.gz",
+      "sha256": "917c920e218b74e725f29173f2859cbfe3fecf484738e9497ef7a3d072c638f3",
+      "compressedBytes": 448170,
+      "passageCount": 110,
+      "minWords": 557,
+      "maxWords": 7798,
+      "avgReadabilityScore": 70.98,
       "status": "PASS"
     },
     {
@@ -483,6 +834,32 @@
       "minWords": 554,
       "maxWords": 6160,
       "avgReadabilityScore": 73.61,
+      "status": "PASS"
+    },
+    {
+      "slug": "geochemistry_and_carbon_cycle",
+      "heading": "Geochemistry and Carbon Cycle",
+      "theme": "WORLD",
+      "path": "extra_topics/geochemistry_and_carbon_cycle.json.gz",
+      "sha256": "d438cc2fbe119a0afee8305fbde649b313e627ff244f19ff915fbce54226ee6a",
+      "compressedBytes": 414381,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 9636,
+      "avgReadabilityScore": 71.8,
+      "status": "PASS"
+    },
+    {
+      "slug": "geometry",
+      "heading": "Geometry",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/geometry.json.gz",
+      "sha256": "2a9821fe8a680a5ab79b445aeb5e0b96d0a731d3c51f29e318b8b22f888799e8",
+      "compressedBytes": 283905,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 6317,
+      "avgReadabilityScore": 73.43,
       "status": "PASS"
     },
     {
@@ -616,6 +993,19 @@
       "status": "PASS"
     },
     {
+      "slug": "hydrology",
+      "heading": "Hydrology",
+      "theme": "WORLD",
+      "path": "extra_topics/hydrology.json.gz",
+      "sha256": "d94d638c94dd05519a5e1114d9e5bb2520be6f800fd47f8c875d80a28c61a4af",
+      "compressedBytes": 437459,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 8587,
+      "avgReadabilityScore": 73.34,
+      "status": "PASS"
+    },
+    {
       "slug": "illustration",
       "heading": "Illustration",
       "theme": "LITERATURE",
@@ -652,6 +1042,19 @@
       "minWords": 551,
       "maxWords": 6817,
       "avgReadabilityScore": 76.78,
+      "status": "PASS"
+    },
+    {
+      "slug": "inorganic_chemistry",
+      "heading": "Inorganic Chemistry",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/inorganic_chemistry.json.gz",
+      "sha256": "56edbfb8fbf908d5a5411fbce0b97cce57ae56e060e2097357970e185dffa2c6",
+      "compressedBytes": 212018,
+      "passageCount": 47,
+      "minWords": 567,
+      "maxWords": 8581,
+      "avgReadabilityScore": 72.19,
       "status": "PASS"
     },
     {
@@ -720,6 +1123,19 @@
       "status": "PASS"
     },
     {
+      "slug": "kinetic_energy",
+      "heading": "Kinetic Energy",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/kinetic_energy.json.gz",
+      "sha256": "2dfc5d5911f08d36d81d20a335511a53e09e6c4279e5df1bdeae20a0e5b6cca9",
+      "compressedBytes": 390126,
+      "passageCount": 110,
+      "minWords": 562,
+      "maxWords": 9454,
+      "avgReadabilityScore": 72.81,
+      "status": "PASS"
+    },
+    {
       "slug": "kitchens",
       "heading": "Kitchens",
       "theme": "WORLD",
@@ -759,6 +1175,19 @@
       "status": "PASS"
     },
     {
+      "slug": "linear_algebra",
+      "heading": "Linear Algebra",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/linear_algebra.json.gz",
+      "sha256": "63fcdf18ca98897f55620e7841c4ea86819bbc908d3f87062a8656c35f83d1db",
+      "compressedBytes": 184418,
+      "passageCount": 47,
+      "minWords": 569,
+      "maxWords": 7886,
+      "avgReadabilityScore": 71.13,
+      "status": "PASS"
+    },
+    {
       "slug": "mammals",
       "heading": "Mammals",
       "theme": "BIOLOGY",
@@ -782,6 +1211,32 @@
       "minWords": 559,
       "maxWords": 9852,
       "avgReadabilityScore": 73.46,
+      "status": "PASS"
+    },
+    {
+      "slug": "meteorology",
+      "heading": "Meteorology",
+      "theme": "WORLD",
+      "path": "extra_topics/meteorology.json.gz",
+      "sha256": "82ebdf648c8be602a48219f39f46cfa6c2a906e53a44b11d8425aaba3eab0230",
+      "compressedBytes": 422814,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9564,
+      "avgReadabilityScore": 72.8,
+      "status": "PASS"
+    },
+    {
+      "slug": "mineralogy",
+      "heading": "Mineralogy",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/mineralogy.json.gz",
+      "sha256": "70fdacb2c54cc60149a2c8edba300ebd4bce4e26e901b7825f9e3cdcc6c3c6d7",
+      "compressedBytes": 431136,
+      "passageCount": 110,
+      "minWords": 555,
+      "maxWords": 7603,
+      "avgReadabilityScore": 70.72,
       "status": "PASS"
     },
     {
@@ -837,6 +1292,32 @@
       "status": "PASS"
     },
     {
+      "slug": "mycology",
+      "heading": "Mycology",
+      "theme": "BIOLOGY",
+      "path": "extra_topics/mycology.json.gz",
+      "sha256": "45d4c134a05deeb799f734fda11680818b36c808b885c18577aa7b845da50ac5",
+      "compressedBytes": 369631,
+      "passageCount": 110,
+      "minWords": 568,
+      "maxWords": 8912,
+      "avgReadabilityScore": 70.57,
+      "status": "PASS"
+    },
+    {
+      "slug": "nanotechnology",
+      "heading": "Nanotechnology",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/nanotechnology.json.gz",
+      "sha256": "5fa699d8cff85d9aed495ff7c1f6b0b6d8a4d0b4a85cc1d8717f7176f81749ed",
+      "compressedBytes": 472409,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9406,
+      "avgReadabilityScore": 69.73,
+      "status": "PASS"
+    },
+    {
       "slug": "natural_resources",
       "heading": "Natural Resources",
       "theme": "WORLD",
@@ -873,6 +1354,32 @@
       "minWords": 562,
       "maxWords": 6808,
       "avgReadabilityScore": 73.29,
+      "status": "PASS"
+    },
+    {
+      "slug": "nuclear_and_particle_physics",
+      "heading": "Nuclear and Particle Physics",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/nuclear_and_particle_physics.json.gz",
+      "sha256": "499574b2761e7f0c9df30b4f00af78ff828cf4dc54c6963ba16da9047241219c",
+      "compressedBytes": 399229,
+      "passageCount": 109,
+      "minWords": 565,
+      "maxWords": 9479,
+      "avgReadabilityScore": 70.59,
+      "status": "PASS"
+    },
+    {
+      "slug": "number_theory",
+      "heading": "Number Theory",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/number_theory.json.gz",
+      "sha256": "dfd1480746bf18c8e313ed077b0b48c78ee40f6eee314c84c20958a04480c711",
+      "compressedBytes": 163559,
+      "passageCount": 46,
+      "minWords": 557,
+      "maxWords": 4058,
+      "avgReadabilityScore": 69.91,
       "status": "PASS"
     },
     {
@@ -915,6 +1422,19 @@
       "status": "PASS"
     },
     {
+      "slug": "oceanography_and_marine_life",
+      "heading": "Oceanography and Marine Life",
+      "theme": "WORLD",
+      "path": "extra_topics/oceanography_and_marine_life.json.gz",
+      "sha256": "693b8b91604daf4f923cb9dcf893179de31f43e957a0610667e1d4c166476569",
+      "compressedBytes": 469745,
+      "passageCount": 109,
+      "minWords": 553,
+      "maxWords": 9527,
+      "avgReadabilityScore": 72.72,
+      "status": "PASS"
+    },
+    {
       "slug": "opera",
       "heading": "Opera",
       "theme": "LITERATURE",
@@ -941,6 +1461,19 @@
       "status": "PASS"
     },
     {
+      "slug": "optics_and_light",
+      "heading": "Optics and Light",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/optics_and_light.json.gz",
+      "sha256": "079e4cb55230a41eb73439cfb2eadd189f17e498ef5c7bf988ae4456051a1443",
+      "compressedBytes": 451579,
+      "passageCount": 110,
+      "minWords": 571,
+      "maxWords": 8207,
+      "avgReadabilityScore": 72.03,
+      "status": "PASS"
+    },
+    {
       "slug": "orbits",
       "heading": "Orbits",
       "theme": "ASTRONOMY",
@@ -951,6 +1484,19 @@
       "minWords": 550,
       "maxWords": 7699,
       "avgReadabilityScore": 72.05,
+      "status": "PASS"
+    },
+    {
+      "slug": "organic_chemistry",
+      "heading": "Organic Chemistry",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/organic_chemistry.json.gz",
+      "sha256": "d03c87f18d1f5509bd105962bf8b81dbe7c104e7fbc6c1f7f70308e58d2e8746",
+      "compressedBytes": 222049,
+      "passageCount": 47,
+      "minWords": 554,
+      "maxWords": 8026,
+      "avgReadabilityScore": 72.25,
       "status": "PASS"
     },
     {
@@ -980,6 +1526,19 @@
       "status": "PASS"
     },
     {
+      "slug": "ornithology",
+      "heading": "Ornithology",
+      "theme": "BIOLOGY",
+      "path": "extra_topics/ornithology.json.gz",
+      "sha256": "67eb407d7392bbe7b73ae3aa5214ee86c25bc5f042b2944f0ba004f466183d71",
+      "compressedBytes": 392585,
+      "passageCount": 110,
+      "minWords": 558,
+      "maxWords": 9502,
+      "avgReadabilityScore": 74.15,
+      "status": "PASS"
+    },
+    {
       "slug": "orthopedics",
       "heading": "Orthopedics",
       "theme": "BIOLOGY",
@@ -993,6 +1552,19 @@
       "status": "PASS"
     },
     {
+      "slug": "paleogeography_and_ancient_continents",
+      "heading": "Paleogeography and Ancient Continents",
+      "theme": "WORLD",
+      "path": "extra_topics/paleogeography_and_ancient_continents.json.gz",
+      "sha256": "c9df52f3e30e8c8303395c8e5cda0245c899b806d80f7a9120c614aa053caddb",
+      "compressedBytes": 321019,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 7340,
+      "avgReadabilityScore": 71.78,
+      "status": "PASS"
+    },
+    {
       "slug": "paleontology",
       "heading": "Paleontology",
       "theme": "BIOLOGY",
@@ -1003,6 +1575,19 @@
       "minWords": 550,
       "maxWords": 7202,
       "avgReadabilityScore": 68.54,
+      "status": "PASS"
+    },
+    {
+      "slug": "parasitology",
+      "heading": "Parasitology",
+      "theme": "BIOLOGY",
+      "path": "extra_topics/parasitology.json.gz",
+      "sha256": "85f008b769ab8d6f7bd235cf2386230cc76720c21973f17b77e9a7125e0c4038",
+      "compressedBytes": 390220,
+      "passageCount": 110,
+      "minWords": 565,
+      "maxWords": 7223,
+      "avgReadabilityScore": 73.85,
       "status": "PASS"
     },
     {
@@ -1032,6 +1617,19 @@
       "status": "PASS"
     },
     {
+      "slug": "philology",
+      "heading": "Philology",
+      "theme": "LITERATURE",
+      "path": "extra_topics/philology.json.gz",
+      "sha256": "bd258e425f90f7dfd485df8f519a4834fa01f43ad2e23adf960727cc737d9ca3",
+      "compressedBytes": 480391,
+      "passageCount": 110,
+      "minWords": 560,
+      "maxWords": 7800,
+      "avgReadabilityScore": 70.66,
+      "status": "PASS"
+    },
+    {
       "slug": "photography",
       "heading": "Photography",
       "theme": "TECHNOLOGY",
@@ -1045,6 +1643,32 @@
       "status": "PASS"
     },
     {
+      "slug": "photonics",
+      "heading": "Photonics",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/photonics.json.gz",
+      "sha256": "5a9e500c8b56cfe63f493afd6d53d7c997a83007edb1a85db6f34c3538cf84f1",
+      "compressedBytes": 488085,
+      "passageCount": 110,
+      "minWords": 551,
+      "maxWords": 8329,
+      "avgReadabilityScore": 73.4,
+      "status": "PASS"
+    },
+    {
+      "slug": "physical_chemistry",
+      "heading": "Physical Chemistry",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/physical_chemistry.json.gz",
+      "sha256": "a46b6fa4e7809aa68dfb343e03f142b61b2b55c2c1c8fc9f87d62ee5e3fc10bb",
+      "compressedBytes": 196524,
+      "passageCount": 47,
+      "minWords": 593,
+      "maxWords": 6729,
+      "avgReadabilityScore": 69.7,
+      "status": "PASS"
+    },
+    {
       "slug": "planets",
       "heading": "Planets",
       "theme": "ASTRONOMY",
@@ -1055,6 +1679,19 @@
       "minWords": 553,
       "maxWords": 9658,
       "avgReadabilityScore": 76.17,
+      "status": "PASS"
+    },
+    {
+      "slug": "plant_physiology_and_agronomy",
+      "heading": "Plant Physiology and Agronomy",
+      "theme": "BIOLOGY",
+      "path": "extra_topics/plant_physiology_and_agronomy.json.gz",
+      "sha256": "a8632d379dd04a32b0488024a457f21595a719456d1030afd494151c9a0c7c79",
+      "compressedBytes": 411851,
+      "passageCount": 110,
+      "minWords": 551,
+      "maxWords": 6273,
+      "avgReadabilityScore": 72.0,
       "status": "PASS"
     },
     {
@@ -1081,6 +1718,19 @@
       "minWords": 557,
       "maxWords": 8736,
       "avgReadabilityScore": 75.65,
+      "status": "PASS"
+    },
+    {
+      "slug": "pragmatism",
+      "heading": "Pragmatism",
+      "theme": "LITERATURE",
+      "path": "extra_topics/pragmatism.json.gz",
+      "sha256": "f63aa8812a96288517881e5e81d7597ab7a28c8811adcfa48b8b7c03c0ff4299",
+      "compressedBytes": 549807,
+      "passageCount": 110,
+      "minWords": 560,
+      "maxWords": 9519,
+      "avgReadabilityScore": 71.03,
       "status": "PASS"
     },
     {
@@ -1149,6 +1799,19 @@
       "status": "PASS"
     },
     {
+      "slug": "pure_mathematics",
+      "heading": "Pure Mathematics",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/pure_mathematics.json.gz",
+      "sha256": "0827ba59389e8893f34fb8874fa45f352e01df3b6314a0efa9e6aaef35897a4d",
+      "compressedBytes": 194399,
+      "passageCount": 46,
+      "minWords": 610,
+      "maxWords": 9659,
+      "avgReadabilityScore": 70.13,
+      "status": "PASS"
+    },
+    {
       "slug": "quakes",
       "heading": "Quakes",
       "theme": "WORLD",
@@ -1214,6 +1877,19 @@
       "status": "PASS"
     },
     {
+      "slug": "real_and_complex_analysis",
+      "heading": "Real and Complex Analysis",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/real_and_complex_analysis.json.gz",
+      "sha256": "afded4bb0e17bb3936e5f4b1b5af72b25fd67360da46a714451863399a3c81b3",
+      "compressedBytes": 306568,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 6820,
+      "avgReadabilityScore": 75.14,
+      "status": "PASS"
+    },
+    {
       "slug": "real_estate",
       "heading": "Real Estate",
       "theme": "WORLD",
@@ -1224,6 +1900,19 @@
       "minWords": 561,
       "maxWords": 9452,
       "avgReadabilityScore": 75.51,
+      "status": "PASS"
+    },
+    {
+      "slug": "regional_geography_and_cultural_landscapes",
+      "heading": "Regional Geography and Cultural Landscapes",
+      "theme": "WORLD",
+      "path": "extra_topics/regional_geography_and_cultural_landscapes.json.gz",
+      "sha256": "d9ea5c4e96ce87805b59ec034f2aed458bdd28b7516f704df4bc3969a0990570",
+      "compressedBytes": 487318,
+      "passageCount": 110,
+      "minWords": 561,
+      "maxWords": 9480,
+      "avgReadabilityScore": 72.18,
       "status": "PASS"
     },
     {
@@ -1279,6 +1968,45 @@
       "status": "PASS"
     },
     {
+      "slug": "science",
+      "heading": "Science",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/science.json.gz",
+      "sha256": "fa25e1e1ad1dff4159c16294c80027ea4c7bb847d477495c470328eca5ad8c13",
+      "compressedBytes": 479330,
+      "passageCount": 110,
+      "minWords": 555,
+      "maxWords": 9475,
+      "avgReadabilityScore": 71.27,
+      "status": "PASS"
+    },
+    {
+      "slug": "seismology",
+      "heading": "Seismology",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/seismology.json.gz",
+      "sha256": "650019b112c983166639d9ce5500039c0448474c648ef8d3764e46879730a8dc",
+      "compressedBytes": 382662,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 9483,
+      "avgReadabilityScore": 72.12,
+      "status": "PASS"
+    },
+    {
+      "slug": "semantics",
+      "heading": "Semantics",
+      "theme": "LITERATURE",
+      "path": "extra_topics/semantics.json.gz",
+      "sha256": "15d815ff4994bbced35b056d159bc5c9698e2335f6a85f5e36d3a9e7047bfab3",
+      "compressedBytes": 407035,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 9469,
+      "avgReadabilityScore": 73.26,
+      "status": "PASS"
+    },
+    {
       "slug": "ships",
       "heading": "Ships",
       "theme": "TECHNOLOGY",
@@ -1331,6 +2059,19 @@
       "status": "PASS"
     },
     {
+      "slug": "solid_state_physics",
+      "heading": "Solid State Physics",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/solid_state_physics.json.gz",
+      "sha256": "7bec4de1d04aa6c235a0b177c988fdb3cdfe71a0312ea3f0e9e3d7cc3490498d",
+      "compressedBytes": 193244,
+      "passageCount": 47,
+      "minWords": 563,
+      "maxWords": 6173,
+      "avgReadabilityScore": 71.76,
+      "status": "PASS"
+    },
+    {
       "slug": "stained_glass",
       "heading": "Stained Glass",
       "theme": "LITERATURE",
@@ -1354,6 +2095,32 @@
       "minWords": 557,
       "maxWords": 8753,
       "avgReadabilityScore": 74.69,
+      "status": "PASS"
+    },
+    {
+      "slug": "statistics_and_probability",
+      "heading": "Statistics and Probability",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/statistics_and_probability.json.gz",
+      "sha256": "92c905b57b979e9d5296a3d5cc7429df9b367a443181639c8482f02dcb43291c",
+      "compressedBytes": 344918,
+      "passageCount": 110,
+      "minWords": 551,
+      "maxWords": 4550,
+      "avgReadabilityScore": 73.14,
+      "status": "PASS"
+    },
+    {
+      "slug": "stoicism",
+      "heading": "Stoicism",
+      "theme": "LITERATURE",
+      "path": "extra_topics/stoicism.json.gz",
+      "sha256": "d94a3452cb6a172182dbe9b062a14455cda8def02b476637f02efbde747b2b48",
+      "compressedBytes": 488065,
+      "passageCount": 109,
+      "minWords": 552,
+      "maxWords": 9460,
+      "avgReadabilityScore": 70.9,
       "status": "PASS"
     },
     {
@@ -1409,6 +2176,45 @@
       "status": "PASS"
     },
     {
+      "slug": "thermodynamics_and_heat",
+      "heading": "Thermodynamics and Heat",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/thermodynamics_and_heat.json.gz",
+      "sha256": "6d483f9adc4d03079b469141f148bfc5dbdc5b2237db4260ae10ce99d52f41c9",
+      "compressedBytes": 404166,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9434,
+      "avgReadabilityScore": 72.51,
+      "status": "PASS"
+    },
+    {
+      "slug": "topology_and_abstract_algebra",
+      "heading": "Topology and Abstract Algebra",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/topology_and_abstract_algebra.json.gz",
+      "sha256": "0fd299693db8ff17b4750758fb9e901036d3e879e2b3fbe9af37d592bbe5c870",
+      "compressedBytes": 300417,
+      "passageCount": 110,
+      "minWords": 558,
+      "maxWords": 7029,
+      "avgReadabilityScore": 74.62,
+      "status": "PASS"
+    },
+    {
+      "slug": "toxicology",
+      "heading": "Toxicology",
+      "theme": "BIOLOGY",
+      "path": "extra_topics/toxicology.json.gz",
+      "sha256": "62ee289a7d4975c16a25a49bf03c1a01b654fa045f2b895cf5be5658e64b79b5",
+      "compressedBytes": 405323,
+      "passageCount": 110,
+      "minWords": 561,
+      "maxWords": 9450,
+      "avgReadabilityScore": 71.23,
+      "status": "PASS"
+    },
+    {
       "slug": "toys",
       "heading": "Toys",
       "theme": "WORLD",
@@ -1461,6 +2267,19 @@
       "status": "PASS"
     },
     {
+      "slug": "trigonometry",
+      "heading": "Trigonometry",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/trigonometry.json.gz",
+      "sha256": "a053bf190d76d068cc17e7e0519d48d064225fc006b0aac4be0679f6fbd2fcd4",
+      "compressedBytes": 332716,
+      "passageCount": 110,
+      "minWords": 573,
+      "maxWords": 6249,
+      "avgReadabilityScore": 75.06,
+      "status": "PASS"
+    },
+    {
       "slug": "tunnels",
       "heading": "Tunnels",
       "theme": "TECHNOLOGY",
@@ -1497,6 +2316,19 @@
       "minWords": 555,
       "maxWords": 9487,
       "avgReadabilityScore": 73.31,
+      "status": "PASS"
+    },
+    {
+      "slug": "urban_geography_and_megacities",
+      "heading": "Urban Geography and Megacities",
+      "theme": "WORLD",
+      "path": "extra_topics/urban_geography_and_megacities.json.gz",
+      "sha256": "2ec91bc8af9d80847ddd70d6bb6d5e85681f2f7cc37aad49a0aae8e8ac50c26d",
+      "compressedBytes": 394305,
+      "passageCount": 110,
+      "minWords": 560,
+      "maxWords": 9428,
+      "avgReadabilityScore": 77.23,
       "status": "PASS"
     },
     {
@@ -1588,6 +2420,19 @@
       "minWords": 567,
       "maxWords": 5314,
       "avgReadabilityScore": 76.39,
+      "status": "PASS"
+    },
+    {
+      "slug": "virology",
+      "heading": "Virology",
+      "theme": "BIOLOGY",
+      "path": "extra_topics/virology.json.gz",
+      "sha256": "6501ddc03fc66c7280cf71da6e213f0a20714fa497d91cb2a7963ad6fbd1ce0d",
+      "compressedBytes": 372512,
+      "passageCount": 110,
+      "minWords": 563,
+      "maxWords": 9435,
+      "avgReadabilityScore": 73.42,
       "status": "PASS"
     },
     {
@@ -1708,6 +2553,19 @@
       "status": "PASS"
     },
     {
+      "slug": "x_rays",
+      "heading": "X-rays",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/x_rays.json.gz",
+      "sha256": "b30b5ae72598fbd575316c7d4a6766321783c95b9d9895bb1224221d1fdec105",
+      "compressedBytes": 380874,
+      "passageCount": 110,
+      "minWords": 560,
+      "maxWords": 6644,
+      "avgReadabilityScore": 71.21,
+      "status": "PASS"
+    },
+    {
       "slug": "yachts",
       "heading": "Yachts",
       "theme": "WORLD",
@@ -1731,6 +2589,19 @@
       "minWords": 572,
       "maxWords": 9786,
       "avgReadabilityScore": 75.24,
+      "status": "PASS"
+    },
+    {
+      "slug": "zoology",
+      "heading": "Zoology",
+      "theme": "BIOLOGY",
+      "path": "extra_topics/zoology.json.gz",
+      "sha256": "3f68da1c73ca53fcfba1b93ad55a6fbd8cfd8dbc281ccdc30c0aa5d543b8c591",
+      "compressedBytes": 436959,
+      "passageCount": 110,
+      "minWords": 569,
+      "maxWords": 7803,
+      "avgReadabilityScore": 73.79,
       "status": "PASS"
     },
     {
