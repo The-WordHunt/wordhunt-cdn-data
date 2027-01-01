@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2027.01.01.1209",
+  "contentVersion": "2027.01.01.1210",
   "generatedAtUtc": "2027-01-01T12:13:28Z",
   "newsUpdatedAtUtc": "2027-01-01T03:57:08Z",
   "newsRetentionDays": 15,
@@ -957,8 +957,8 @@
       "startLevel": 101,
       "endLevel": 200,
       "path": "levels/levels_0101_0200.json.gz",
-      "sha256": "9fc456ca5452da50699a0e3cea94414fbaeb6f44df11860c6a6ed68e9fa7ce49",
-      "compressedBytes": 270880,
+      "sha256": "5148a6a25d74823b2eccbf0cc0cc2e074e23aeb311fb0b3e3702f11aa2814be6",
+      "compressedBytes": 272168,
       "levelCount": 100
     },
     {
