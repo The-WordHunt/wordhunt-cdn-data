@@ -1,9 +1,35 @@
 {
   "schemaVersion": 2,
   "contentVersion": "2027.01.01.1456",
-  "topicCount": 201,
-  "totalPassages": 20698,
+  "topicCount": 268,
+  "totalPassages": 28056,
   "topics": [
+    {
+      "slug": "abolitionism",
+      "heading": "Abolitionism",
+      "theme": "HISTORY",
+      "path": "extra_topics/abolitionism.json.gz",
+      "sha256": "68d2512e5e62950f814990fc1db3180a2b28928805dd1116ffb2faf8d729b375",
+      "compressedBytes": 385125,
+      "passageCount": 110,
+      "minWords": 560,
+      "maxWords": 8166,
+      "avgReadabilityScore": 74.51,
+      "status": "PASS"
+    },
+    {
+      "slug": "accounting_and_financial_reporting",
+      "heading": "Accounting and Financial Reporting",
+      "theme": "HISTORY",
+      "path": "extra_topics/accounting_and_financial_reporting.json.gz",
+      "sha256": "5f5adff0a8618319866999c71e5e4c1742deb56152240e671e96e6e1c072f18b",
+      "compressedBytes": 389343,
+      "passageCount": 110,
+      "minWords": 554,
+      "maxWords": 9447,
+      "avgReadabilityScore": 75.3,
+      "status": "PASS"
+    },
     {
       "slug": "acoustics_and_sound",
       "heading": "Acoustics and Sound",
@@ -28,6 +54,19 @@
       "minWords": 559,
       "maxWords": 9648,
       "avgReadabilityScore": 75.17,
+      "status": "PASS"
+    },
+    {
+      "slug": "aesthetics",
+      "heading": "Aesthetics",
+      "theme": "LITERATURE",
+      "path": "extra_topics/aesthetics.json.gz",
+      "sha256": "4b7fa27557288034739caf705ce578522dcd56a79d9b6e0a6aee2e13ff935aca",
+      "compressedBytes": 516916,
+      "passageCount": 110,
+      "minWords": 562,
+      "maxWords": 9446,
+      "avgReadabilityScore": 70.86,
       "status": "PASS"
     },
     {
@@ -70,6 +109,19 @@
       "status": "PASS"
     },
     {
+      "slug": "anarchism",
+      "heading": "Anarchism",
+      "theme": "HISTORY",
+      "path": "extra_topics/anarchism.json.gz",
+      "sha256": "1d25a647384d22757468de5382f3455d13466cd3c0a91e391512d72a402b9741",
+      "compressedBytes": 512590,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9555,
+      "avgReadabilityScore": 70.66,
+      "status": "PASS"
+    },
+    {
       "slug": "animal_husbandry",
       "heading": "Animal Husbandry",
       "theme": "BIOLOGY",
@@ -80,6 +132,32 @@
       "minWords": 560,
       "maxWords": 7676,
       "avgReadabilityScore": 70.55,
+      "status": "PASS"
+    },
+    {
+      "slug": "anthropology",
+      "heading": "Anthropology",
+      "theme": "HISTORY",
+      "path": "extra_topics/anthropology.json.gz",
+      "sha256": "86daca6440dcd7d2a1b092e4b0b46172cdb199486ea04ac720de9f482931dd76",
+      "compressedBytes": 524948,
+      "passageCount": 109,
+      "minWords": 560,
+      "maxWords": 9451,
+      "avgReadabilityScore": 70.04,
+      "status": "PASS"
+    },
+    {
+      "slug": "archaeology",
+      "heading": "Archaeology",
+      "theme": "HISTORY",
+      "path": "extra_topics/archaeology.json.gz",
+      "sha256": "59a70c5d4063f0b8372e33390b19d44ece2bcb0650f0bba0fc4274cd2298f66f",
+      "compressedBytes": 435972,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 8136,
+      "avgReadabilityScore": 71.74,
       "status": "PASS"
     },
     {
@@ -132,6 +210,19 @@
       "minWords": 551,
       "maxWords": 9423,
       "avgReadabilityScore": 73.77,
+      "status": "PASS"
+    },
+    {
+      "slug": "banking_and_finance",
+      "heading": "Banking and Finance",
+      "theme": "HISTORY",
+      "path": "extra_topics/banking_and_finance.json.gz",
+      "sha256": "7cfd6712eeeac059419942b5816821b13d674db5bcfd922a67ee627c4745bb5b",
+      "compressedBytes": 458475,
+      "passageCount": 110,
+      "minWords": 580,
+      "maxWords": 9456,
+      "avgReadabilityScore": 75.03,
       "status": "PASS"
     },
     {
@@ -382,6 +473,19 @@
       "status": "PASS"
     },
     {
+      "slug": "classics",
+      "heading": "Classics",
+      "theme": "LITERATURE",
+      "path": "extra_topics/classics.json.gz",
+      "sha256": "ba00e34507b0bd4b7836c16790ca153bf0cd1f470f84a65938745532abab7252",
+      "compressedBytes": 529687,
+      "passageCount": 110,
+      "minWords": 559,
+      "maxWords": 8976,
+      "avgReadabilityScore": 72.57,
+      "status": "PASS"
+    },
+    {
       "slug": "climate",
       "heading": "Climate",
       "theme": "WORLD",
@@ -418,6 +522,58 @@
       "minWords": 553,
       "maxWords": 9620,
       "avgReadabilityScore": 75.26,
+      "status": "PASS"
+    },
+    {
+      "slug": "colonialism",
+      "heading": "Colonialism",
+      "theme": "HISTORY",
+      "path": "extra_topics/colonialism.json.gz",
+      "sha256": "a109beff6896b371b1bb86d7fdbd4ae51159ef19b91bf58f04ad9b0f77b2a5da",
+      "compressedBytes": 651942,
+      "passageCount": 110,
+      "minWords": 555,
+      "maxWords": 9667,
+      "avgReadabilityScore": 69.68,
+      "status": "PASS"
+    },
+    {
+      "slug": "communications",
+      "heading": "Communications",
+      "theme": "HISTORY",
+      "path": "extra_topics/communications.json.gz",
+      "sha256": "20968c7f2846eaad3a12cc3d46641651abf31f153b561b8f4d8c21c946a17d68",
+      "compressedBytes": 608954,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9765,
+      "avgReadabilityScore": 69.29,
+      "status": "PASS"
+    },
+    {
+      "slug": "comparative_literature",
+      "heading": "Comparative Literature",
+      "theme": "LITERATURE",
+      "path": "extra_topics/comparative_literature.json.gz",
+      "sha256": "21fcac2180d60ff29dd8897fe587fda90114f4febb5104eddf8458fafc747034",
+      "compressedBytes": 339338,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 5198,
+      "avgReadabilityScore": 69.36,
+      "status": "PASS"
+    },
+    {
+      "slug": "computers",
+      "heading": "Computers",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/computers.json.gz",
+      "sha256": "e8e300b825a934955ac9f057c58114ae681f6c71ef40734151c1f1d9bd9c7ac7",
+      "compressedBytes": 460569,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 9462,
+      "avgReadabilityScore": 74.49,
       "status": "PASS"
     },
     {
@@ -473,6 +629,19 @@
       "status": "PASS"
     },
     {
+      "slug": "criminology",
+      "heading": "Criminology",
+      "theme": "HISTORY",
+      "path": "extra_topics/criminology.json.gz",
+      "sha256": "0d29acf78fc71af0ce2c81f4b584100deb0a6aa56b60c1dbfc88fe619d55d239",
+      "compressedBytes": 475896,
+      "passageCount": 108,
+      "minWords": 552,
+      "maxWords": 9497,
+      "avgReadabilityScore": 73.42,
+      "status": "PASS"
+    },
+    {
       "slug": "cryptography",
       "heading": "Cryptography",
       "theme": "TECHNOLOGY",
@@ -512,6 +681,19 @@
       "status": "PASS"
     },
     {
+      "slug": "cultural_studies",
+      "heading": "Cultural Studies",
+      "theme": "LITERATURE",
+      "path": "extra_topics/cultural_studies.json.gz",
+      "sha256": "42eacd5ebc46f949953c2df1b58d750227a7e875477ef02dd987d83a0bb8993b",
+      "compressedBytes": 545143,
+      "passageCount": 110,
+      "minWords": 560,
+      "maxWords": 9519,
+      "avgReadabilityScore": 71.46,
+      "status": "PASS"
+    },
+    {
       "slug": "cybernetics",
       "heading": "Cybernetics",
       "theme": "TECHNOLOGY",
@@ -522,6 +704,45 @@
       "minWords": 553,
       "maxWords": 9547,
       "avgReadabilityScore": 71.64,
+      "status": "PASS"
+    },
+    {
+      "slug": "data_structures_and_algorithms",
+      "heading": "Data Structures and Algorithms",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/data_structures_and_algorithms.json.gz",
+      "sha256": "c32786981a4dea924a4e2a8304bbae72262c6ec2463ed523df3ddfaf1db3d1df",
+      "compressedBytes": 317020,
+      "passageCount": 110,
+      "minWords": 554,
+      "maxWords": 5541,
+      "avgReadabilityScore": 74.42,
+      "status": "PASS"
+    },
+    {
+      "slug": "database_management_systems",
+      "heading": "Database Management Systems",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/database_management_systems.json.gz",
+      "sha256": "280c91f1c8c010964e3b6ce2697b35c21e652c8f4c0318234564ed038844ba01",
+      "compressedBytes": 347176,
+      "passageCount": 110,
+      "minWords": 552,
+      "maxWords": 6053,
+      "avgReadabilityScore": 76.88,
+      "status": "PASS"
+    },
+    {
+      "slug": "demography_and_population",
+      "heading": "Demography and Population",
+      "theme": "HISTORY",
+      "path": "extra_topics/demography_and_population.json.gz",
+      "sha256": "50daebb8744fc1a0a4874880dd6f3a3a77d2e411d4e100049cf62cd6021a89e8",
+      "compressedBytes": 646698,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 9663,
+      "avgReadabilityScore": 73.19,
       "status": "PASS"
     },
     {
@@ -548,6 +769,32 @@
       "minWords": 562,
       "maxWords": 9440,
       "avgReadabilityScore": 71.87,
+      "status": "PASS"
+    },
+    {
+      "slug": "design",
+      "heading": "Design",
+      "theme": "LITERATURE",
+      "path": "extra_topics/design.json.gz",
+      "sha256": "af294209400d16864c41b5426dc91189add6339654b116cb02a906e738e7bbc3",
+      "compressedBytes": 375017,
+      "passageCount": 110,
+      "minWords": 555,
+      "maxWords": 9513,
+      "avgReadabilityScore": 73.37,
+      "status": "PASS"
+    },
+    {
+      "slug": "dialects",
+      "heading": "Dialects",
+      "theme": "LITERATURE",
+      "path": "extra_topics/dialects.json.gz",
+      "sha256": "e41ac1bd9ee24c3c5ec207512dc0f38d94a488bd275dc8c3dc260214c88168f6",
+      "compressedBytes": 532553,
+      "passageCount": 109,
+      "minWords": 562,
+      "maxWords": 9555,
+      "avgReadabilityScore": 70.74,
       "status": "PASS"
     },
     {
@@ -655,6 +902,19 @@
       "status": "PASS"
     },
     {
+      "slug": "econometrics_and_development_economics",
+      "heading": "Econometrics and Development Economics",
+      "theme": "HISTORY",
+      "path": "extra_topics/econometrics_and_development_economics.json.gz",
+      "sha256": "2fe692690ab24f0c48d6bbe972edf1c020ad469300e481c034e100c16d5e1167",
+      "compressedBytes": 341233,
+      "passageCount": 110,
+      "minWords": 551,
+      "maxWords": 4873,
+      "avgReadabilityScore": 74.07,
+      "status": "PASS"
+    },
+    {
       "slug": "electromagnetism",
       "heading": "Electromagnetism",
       "theme": "ASTRONOMY",
@@ -665,6 +925,32 @@
       "minWords": 561,
       "maxWords": 9513,
       "avgReadabilityScore": 73.21,
+      "status": "PASS"
+    },
+    {
+      "slug": "electronics_and_circuits",
+      "heading": "Electronics and Circuits",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/electronics_and_circuits.json.gz",
+      "sha256": "fac968ce926d84cef62dc7701cc9390b2fed0ec95c56ec2cd0b02331220b9143",
+      "compressedBytes": 426142,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 8266,
+      "avgReadabilityScore": 73.72,
+      "status": "PASS"
+    },
+    {
+      "slug": "electronics_and_communication_engineering",
+      "heading": "Electronics and Communication Engineering",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/electronics_and_communication_engineering.json.gz",
+      "sha256": "e2b89555420853813990d07fcd2dca1453b4c0e6f0d73c3c1aa78f3d3d930cf6",
+      "compressedBytes": 372744,
+      "passageCount": 110,
+      "minWords": 561,
+      "maxWords": 6533,
+      "avgReadabilityScore": 74.3,
       "status": "PASS"
     },
     {
@@ -795,6 +1081,19 @@
       "minWords": 550,
       "maxWords": 9418,
       "avgReadabilityScore": 71.83,
+      "status": "PASS"
+    },
+    {
+      "slug": "ethics_and_morality",
+      "heading": "Ethics and Morality",
+      "theme": "LITERATURE",
+      "path": "extra_topics/ethics_and_morality.json.gz",
+      "sha256": "a6c487167c688bd1790228c4de22c6167fc829e159d114f66dbbf6ba03c43b4d",
+      "compressedBytes": 543699,
+      "passageCount": 110,
+      "minWords": 570,
+      "maxWords": 9509,
+      "avgReadabilityScore": 71.05,
       "status": "PASS"
     },
     {
@@ -951,6 +1250,32 @@
       "minWords": 554,
       "maxWords": 6160,
       "avgReadabilityScore": 73.61,
+      "status": "PASS"
+    },
+    {
+      "slug": "gastronomy",
+      "heading": "Gastronomy",
+      "theme": "LITERATURE",
+      "path": "extra_topics/gastronomy.json.gz",
+      "sha256": "32b2248cc9d444d12d68bb1f9fdcafd39e06f86ca13915c763cb66315f7d67cd",
+      "compressedBytes": 375057,
+      "passageCount": 110,
+      "minWords": 551,
+      "maxWords": 6400,
+      "avgReadabilityScore": 74.69,
+      "status": "PASS"
+    },
+    {
+      "slug": "genealogy",
+      "heading": "Genealogy",
+      "theme": "HISTORY",
+      "path": "extra_topics/genealogy.json.gz",
+      "sha256": "d9b769e33f3379c84cd438710f0714233b78a3f4fd168cb040063e7d61ed1544",
+      "compressedBytes": 459065,
+      "passageCount": 109,
+      "minWords": 558,
+      "maxWords": 9485,
+      "avgReadabilityScore": 72.77,
       "status": "PASS"
     },
     {
@@ -1162,6 +1487,32 @@
       "status": "PASS"
     },
     {
+      "slug": "human_resource_management",
+      "heading": "Human Resource Management",
+      "theme": "HISTORY",
+      "path": "extra_topics/human_resource_management.json.gz",
+      "sha256": "e8b0ce27b463761904a383c4fcbe24a04d08a7c77d51eac14d2e311609a37891",
+      "compressedBytes": 456716,
+      "passageCount": 110,
+      "minWords": 551,
+      "maxWords": 9462,
+      "avgReadabilityScore": 73.02,
+      "status": "PASS"
+    },
+    {
+      "slug": "humanism",
+      "heading": "Humanism",
+      "theme": "LITERATURE",
+      "path": "extra_topics/humanism.json.gz",
+      "sha256": "33123d3423fd2a57e33d63e8a92bfc840447e263aedba2c266d7b5223f2c95ee",
+      "compressedBytes": 574218,
+      "passageCount": 110,
+      "minWords": 554,
+      "maxWords": 9436,
+      "avgReadabilityScore": 72.57,
+      "status": "PASS"
+    },
+    {
       "slug": "hydrology",
       "heading": "Hydrology",
       "theme": "WORLD",
@@ -1211,6 +1562,19 @@
       "minWords": 551,
       "maxWords": 6817,
       "avgReadabilityScore": 76.78,
+      "status": "PASS"
+    },
+    {
+      "slug": "information_technology_basics",
+      "heading": "Information Technology Basics",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/information_technology_basics.json.gz",
+      "sha256": "70aff506873f8c5a2d12ec3b4e7d202df981b5375ccad578dfc5f0c4ec12cf9c",
+      "compressedBytes": 477953,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 9043,
+      "avgReadabilityScore": 74.62,
       "status": "PASS"
     },
     {
@@ -1409,6 +1773,58 @@
       "status": "PASS"
     },
     {
+      "slug": "linguistics",
+      "heading": "Linguistics",
+      "theme": "LITERATURE",
+      "path": "extra_topics/linguistics.json.gz",
+      "sha256": "cc79dcfa6311d891057e721db97d1c9ccfe6a28604497a7c068fe5426b95f299",
+      "compressedBytes": 447903,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 8527,
+      "avgReadabilityScore": 72.4,
+      "status": "PASS"
+    },
+    {
+      "slug": "literature",
+      "heading": "Literature",
+      "theme": "LITERATURE",
+      "path": "extra_topics/literature.json.gz",
+      "sha256": "a5372b09ca8cd72dcd2e13f45558af733a8036f8923fb73a00e9f6efc3e7150f",
+      "compressedBytes": 574843,
+      "passageCount": 110,
+      "minWords": 565,
+      "maxWords": 9659,
+      "avgReadabilityScore": 70.34,
+      "status": "PASS"
+    },
+    {
+      "slug": "logic",
+      "heading": "Logic",
+      "theme": "LITERATURE",
+      "path": "extra_topics/logic.json.gz",
+      "sha256": "2eb37d9d3fa4c871b4150c932e8942acf1ac5764fd8bc380e1640867e08fe2f2",
+      "compressedBytes": 430453,
+      "passageCount": 109,
+      "minWords": 551,
+      "maxWords": 9619,
+      "avgReadabilityScore": 72.63,
+      "status": "PASS"
+    },
+    {
+      "slug": "macroeconomics",
+      "heading": "Macroeconomics",
+      "theme": "HISTORY",
+      "path": "extra_topics/macroeconomics.json.gz",
+      "sha256": "2e1ad0d80cdb826dd7bf6595cd19eeb12f1c8f92cef8e6304436eb784daa6d30",
+      "compressedBytes": 446883,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 9471,
+      "avgReadabilityScore": 73.39,
+      "status": "PASS"
+    },
+    {
       "slug": "mammals",
       "heading": "Mammals",
       "theme": "BIOLOGY",
@@ -1435,6 +1851,19 @@
       "status": "PASS"
     },
     {
+      "slug": "media_studies",
+      "heading": "Media Studies",
+      "theme": "LITERATURE",
+      "path": "extra_topics/media_studies.json.gz",
+      "sha256": "5e5b88c400f153d6b4db292ae5537cae5423d93f26f88ca430388cb46a143af9",
+      "compressedBytes": 565597,
+      "passageCount": 110,
+      "minWords": 579,
+      "maxWords": 9659,
+      "avgReadabilityScore": 69.37,
+      "status": "PASS"
+    },
+    {
       "slug": "meteorology",
       "heading": "Meteorology",
       "theme": "WORLD",
@@ -1458,6 +1887,32 @@
       "minWords": 555,
       "maxWords": 7603,
       "avgReadabilityScore": 70.72,
+      "status": "PASS"
+    },
+    {
+      "slug": "monasticism",
+      "heading": "Monasticism",
+      "theme": "LITERATURE",
+      "path": "extra_topics/monasticism.json.gz",
+      "sha256": "fa185881355f472ed5f563647e52c6e05e616122c40fd4b808258745f5924fac",
+      "compressedBytes": 412038,
+      "passageCount": 110,
+      "minWords": 554,
+      "maxWords": 7105,
+      "avgReadabilityScore": 71.57,
+      "status": "PASS"
+    },
+    {
+      "slug": "monetary_systems",
+      "heading": "Monetary Systems",
+      "theme": "HISTORY",
+      "path": "extra_topics/monetary_systems.json.gz",
+      "sha256": "b9265a6d98e10992f61cfc4294d3e77293d07efb34f1db866e57948137bbd9a6",
+      "compressedBytes": 435606,
+      "passageCount": 110,
+      "minWords": 562,
+      "maxWords": 9528,
+      "avgReadabilityScore": 74.77,
       "status": "PASS"
     },
     {
@@ -1734,6 +2189,19 @@
       "status": "PASS"
     },
     {
+      "slug": "oral_traditions",
+      "heading": "Oral Traditions",
+      "theme": "LITERATURE",
+      "path": "extra_topics/oral_traditions.json.gz",
+      "sha256": "43d216ecc62535c842fb80a5e64bb58064c8e38eacf7de31ecc16bd4208b61ff",
+      "compressedBytes": 449674,
+      "passageCount": 109,
+      "minWords": 554,
+      "maxWords": 9528,
+      "avgReadabilityScore": 74.63,
+      "status": "PASS"
+    },
+    {
       "slug": "orbits",
       "heading": "Orbits",
       "theme": "ASTRONOMY",
@@ -1968,6 +2436,32 @@
       "status": "PASS"
     },
     {
+      "slug": "political_science",
+      "heading": "Political Science",
+      "theme": "ASTRONOMY",
+      "path": "extra_topics/political_science.json.gz",
+      "sha256": "0bff90f1ae76e2d85d8a5e29ed1c0c111109f25837fa36a0cf91eb2cf4bd3ef3",
+      "compressedBytes": 422845,
+      "passageCount": 110,
+      "minWords": 579,
+      "maxWords": 9404,
+      "avgReadabilityScore": 71.51,
+      "status": "PASS"
+    },
+    {
+      "slug": "political_theory",
+      "heading": "Political Theory",
+      "theme": "HISTORY",
+      "path": "extra_topics/political_theory.json.gz",
+      "sha256": "84212628a3d591be090b5085319e89c67694fb0cb60a51e0702e457a6991e863",
+      "compressedBytes": 608312,
+      "passageCount": 110,
+      "minWords": 559,
+      "maxWords": 9834,
+      "avgReadabilityScore": 70.68,
+      "status": "PASS"
+    },
+    {
       "slug": "postal_systems",
       "heading": "Postal Systems",
       "theme": "HISTORY",
@@ -2004,6 +2498,19 @@
       "minWords": 560,
       "maxWords": 9519,
       "avgReadabilityScore": 71.03,
+      "status": "PASS"
+    },
+    {
+      "slug": "printing_and_publishing",
+      "heading": "Printing and Publishing",
+      "theme": "LITERATURE",
+      "path": "extra_topics/printing_and_publishing.json.gz",
+      "sha256": "2fdddaaf1fbf52c8075958e06cd7d42da2d22e92e1db411757788d7c0b1b83c0",
+      "compressedBytes": 374577,
+      "passageCount": 110,
+      "minWords": 554,
+      "maxWords": 5795,
+      "avgReadabilityScore": 76.42,
       "status": "PASS"
     },
     {
@@ -2176,6 +2683,19 @@
       "status": "PASS"
     },
     {
+      "slug": "reading_comprehension_and_rhetoric",
+      "heading": "Reading Comprehension and Rhetoric",
+      "theme": "LITERATURE",
+      "path": "extra_topics/reading_comprehension_and_rhetoric.json.gz",
+      "sha256": "2101e433b592954ec74ec2e11e53a992579c689b0cf77d160c8b110e9a4d78bb",
+      "compressedBytes": 431488,
+      "passageCount": 110,
+      "minWords": 550,
+      "maxWords": 8574,
+      "avgReadabilityScore": 72.34,
+      "status": "PASS"
+    },
+    {
       "slug": "real_and_complex_analysis",
       "heading": "Real and Complex Analysis",
       "theme": "ASTRONOMY",
@@ -2212,6 +2732,19 @@
       "minWords": 561,
       "maxWords": 9480,
       "avgReadabilityScore": 72.18,
+      "status": "PASS"
+    },
+    {
+      "slug": "religious_studies",
+      "heading": "Religious Studies",
+      "theme": "LITERATURE",
+      "path": "extra_topics/religious_studies.json.gz",
+      "sha256": "c7ec3d656619742c874341888fe5182d073cc4accc749debc34fb35ce46810d9",
+      "compressedBytes": 591904,
+      "passageCount": 110,
+      "minWords": 559,
+      "maxWords": 9519,
+      "avgReadabilityScore": 70.84,
       "status": "PASS"
     },
     {
@@ -2303,6 +2836,19 @@
       "minWords": 550,
       "maxWords": 9469,
       "avgReadabilityScore": 73.26,
+      "status": "PASS"
+    },
+    {
+      "slug": "shipbuilding",
+      "heading": "Shipbuilding",
+      "theme": "TECHNOLOGY",
+      "path": "extra_topics/shipbuilding.json.gz",
+      "sha256": "78a805abf636d150d3a83e3e16b138c185a948e39a9735b9d5a7a90a52dd0324",
+      "compressedBytes": 442549,
+      "passageCount": 110,
+      "minWords": 553,
+      "maxWords": 6686,
+      "avgReadabilityScore": 75.16,
       "status": "PASS"
     },
     {
@@ -2862,6 +3408,19 @@
       "minWords": 555,
       "maxWords": 8166,
       "avgReadabilityScore": 76.66,
+      "status": "PASS"
+    },
+    {
+      "slug": "writing_systems",
+      "heading": "Writing Systems",
+      "theme": "LITERATURE",
+      "path": "extra_topics/writing_systems.json.gz",
+      "sha256": "0c2f0aeb701bae06cefc98e20402b6c58393ce30cd991795d0b6301441452425",
+      "compressedBytes": 377985,
+      "passageCount": 110,
+      "minWords": 571,
+      "maxWords": 6156,
+      "avgReadabilityScore": 73.51,
       "status": "PASS"
     },
     {
