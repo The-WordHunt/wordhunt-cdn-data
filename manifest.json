@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2027.01.02.0819",
-  "generatedAtUtc": "2027-01-02T08:19:52Z",
+  "contentVersion": "2027.01.02.0821",
+  "generatedAtUtc": "2027-01-02T08:21:47Z",
   "newsUpdatedAtUtc": "2027-01-02T03:38:55Z",
   "newsRetentionDays": 15,
   "dictionaryPacks": [
@@ -947,10 +947,10 @@
       "startLevel": 1,
       "endLevel": 100,
       "path": "levels/levels_0001_0100.json.gz",
-      "sha256": "ab048da660840b41d20151f42db1c8eba2d0e2fe07886c783ee81328532c3cc6",
-      "compressedBytes": 279735,
+      "sha256": "1311c3c7c68a8c27f56c73a8fe5ca3bba42e3ec0b531f329f4d64d3dd244df0c",
+      "compressedBytes": 280033,
       "levelCount": 100,
-      "wordCount": 120322
+      "wordCount": 120321
     },
     {
       "id": "levels_0101_0200",
